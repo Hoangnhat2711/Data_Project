@@ -1,0 +1,178 @@
+HƯỚNG DẪN FEATURE (MŨ, ÁO, QUẦN, GIÀY, HOẠT ĐỘNG)
+================================================================================
+
+Mục tiêu: Chuẩn hóa câu mô tả trang phục (shirt, pants, shoes, PPE) và hoạt động (activity)
+để trích xuất thuộc tính đồng nhất cho cả 5K và 3K.
+
+I. QUY ƯỚC CHUNG
+--------------------------------------------------------------------------------
+1) Ngôn ngữ: tiếng Anh, cú pháp ngắn gọn, đúng ngữ pháp.
+2) Mẫu câu cơ bản cho trang phục: "The person is wearing a/an <color> <item>."
+3) Màu sắc: dùng tên màu cơ bản (black, white, red, orange, yellow, green, blue,
+   brown, gray, pink, purple). Không dùng màu quá chi tiết.
+4) Tránh lặp từ, tránh mô tả thừa. Chỉ ghi chi tiết cần thiết (màu, loại đồ, trạng thái có/không).
+5) Hoạt động (activity): dùng động từ ở hiện tại (standing, walking, sitting, holding, playing...).
+6) Nếu không thấy rõ: dùng "unknown" hoặc bỏ bớt thuộc tính đó.
+
+II. SHIRT (ÁO)
+--------------------------------------------------------------------------------
+Mẫu mô tả: "The person is wearing a <color> shirt." hoặc "The person is wearing a <color> jacket."
+
+Ví dụ chuẩn:
+- The person is wearing a black shirt.
+- The person is wearing a yellow shirt.
+- The person is wearing a red long-sleeved shirt with stripes.  (nếu thực sự nổi bật)
+- The person is wearing an orange jacket.  (khi là áo khoác)
+
+III. PANTS (QUẦN)
+--------------------------------------------------------------------------------
+Mẫu mô tả: "The person is wearing <color> pants." hoặc "The person is wearing blue jeans."
+
+Ví dụ chuẩn:
+- The person is wearing black pants.
+- The person is wearing blue jeans.
+- The person is wearing red pants.
+- The person is wearing orange pants.
+
+IV. SHOES (GIÀY)
+--------------------------------------------------------------------------------
+Mẫu mô tả: "The person is wearing <color> shoes." Nếu không rõ loại/màu: dùng "unknown" hoặc
+bỏ qua.
+
+Ví dụ chuẩn:
+- The person is wearing black shoes.
+- The person is wearing orange shoes.  (if clearly visible)
+- The person is wearing shoes.  (khi không rõ màu)
+
+V. PPE & PHỤ KIỆN (MŨ BẢO HỘ, MŨ THƯỜNG, KHẨU TRANG, GĂNG TAY)
+--------------------------------------------------------------------------------
+Mẫu mô tả khuyến nghị:
+- Hat/Helmet: "The person is wearing a <color> helmet." hoặc "The person is wearing a <color> hat."
+- No Hat: "The person is not wearing a hat."
+- Mask: "The person is wearing a mask." hoặc "The person is not wearing a mask."
+- Gloves: "The person is wearing gloves." hoặc "The person is not wearing gloves."
+
+VI. ACTIVITY (HOẠT ĐỘNG)
+--------------------------------------------------------------------------------
+Mẫu mô tả: câu ngắn, một hành động chính, thêm bối cảnh nếu thực sự cần thiết.
+
+Động từ/hoạt động thường gặp (normalize):
+- standing, walking, sitting, running, holding, playing, looking, posing, working
+
+Ví dụ chuẩn (đã rút gọn từ bản nháp):
+- The person is standing in a room.
+- The person is standing and wearing a yellow jacket.
+- The person is posing with a red ribbon.
+- The person is walking outdoors wearing an orange shirt and pants.
+- The person is standing in front of a flag.
+- The person is standing near a building and looking ahead.
+- The person is standing in a field and looking at the camera.
+- The person is playing a guitar.
+- The person is standing in front of a computer.
+- The person is standing in front of a camera.
+- The person is sitting in a chair and reading a book.
+- The person is standing in a room and holding a phone.
+
+VII. POSE (TƯ THẾ) – (TÙY CHỌN)
+--------------------------------------------------------------------------------
+Chỉ ghi khi cần phân biệt: standing, sitting, walking, bending, raising hand, etc.
+Ví dụ: "The person is standing." / "The person is sitting."
+
+VIII. GỢI Ý KẾT HỢP CÂU (RÚT GỌN, RÕ RÀNG)
+--------------------------------------------------------------------------------
+Khi cần ghép 2–3 thuộc tính quan trọng vào một câu, ưu tiên thứ tự:
+1) Activity/Pose → 2) Shirt/Pants nổi bật → 3) PPE quan trọng
+
+Ví dụ:
+- The person is standing and wearing a black shirt and black pants.
+- The person is walking and wearing an orange shirt and pants.
+- The person is standing and wearing a yellow jacket; holding a backpack.
+
+IX. TRƯỜNG HỢP KHÔNG RÕ
+--------------------------------------------------------------------------------
+- Nếu không xác định được màu: "The person is wearing a shirt." (không nêu màu)
+- Nếu không xác định được item: bỏ mục đó, không suy diễn.
+- Nếu văn cảnh rối: tách thành 1 câu chính, bỏ mô tả phụ không quan trọng.
+
+X. CHECKLIST NHANH
+--------------------------------------------------------------------------------
+- Câu ngắn gọn, đúng ngữ pháp, không lặp từ.
+- Màu cơ bản, loại đồ rõ ràng.
+- 1 hành động chính; bối cảnh chỉ khi cần.
+- PPE ghi rõ có/không nếu thấy rõ.
+- Tránh mô tả thừa; ưu tiên tính nhất quán để dễ trích xuất.
+
+XI. VÍ DỤ TỔNG HỢP (CHUẨN HÓA TỪ NHÁP BAN ĐẦU)
+--------------------------------------------------------------------------------
+Shirt:
+- The person is wearing a black shirt.
+- The person is wearing a yellow shirt.
+- The person is wearing a red long-sleeved shirt with stripes.
+
+Pants:
+- The person is wearing black pants.
+- The person is wearing blue jeans.
+- The person is wearing red pants.
+- The person is wearing orange pants.
+
+Shoes:
+- The person is wearing black shoes.
+- The person is wearing orange shoes.
+
+Activity (từ nháp đã rút gọn):
+- The person is standing in a room, wearing a black shirt and black pants.
+- The person is standing and wearing a yellow jacket; holding a backpack.
+- The person is posing with a red ribbon while wearing a red shirt.
+- The person is walking outdoors wearing an orange shirt and pants.
+- The person is standing in front of a flag.
+- The person is standing near a building and looking ahead.
+- The person is standing in a field and looking at the camera.
+- The person is playing a guitar.
+- The person is standing in front of a computer.
+- The person is standing in front of a camera.
+- The person is sitting in a chair and reading a book.
+- The person is standing in a room and holding a phone.
+
+Hết.
+Cần thống các kiểu về mũ, áo, ...
+
+1. Về shirt
+The person is wearing a black shirt.
+The person is wearing a yellow shirt.
+The person is wearing a red shirt, which appears to be a long-sleeved shirt. The shirt has a striped pattern, giving it a unique and stylish appearance.
+
+The person is wearing black pants. : The person is wearing a "color" ......
+2. Về pant
+
+The person is wearing black pants.
+The person is wearing blue jeans.
+The person is wearing a pair of red pants.
+The person is wearing orange pants.
+The person is wearing a pair of red pants.
+The person is wearing black pants.
+
+
+3.
+shoes
+The person is wearing black shoes.
+The person is wearing a pair of black shoes.
+The person is wearing black shoes.
+The person is wearing orange shoes. However, the specific details of the shoe type and color are not visible in the image.
+The person is wearing black shoes.
+The person is wearing black shoes.
+The person is wearing black shoes.
+
+4. 
+activity
+The person is standing in a dark room, wearing a black shirt and black pants. They are holding a black watch in their hand.
+The person is standing and wearing a yellow jacket. They are also holding a backpack, which suggests that they might be preparing for a trip or have just returned from one.
+The person is standing in a room, wearing a red shirt and holding a pink ribbon. They appear to be posing for a picture or participating in an event that involves the ribbon.
+The person is walking, wearing an orange shirt and pants. They are likely engaged in some form of exercise or outdoor activity, as the bright color of their clothing makes them easily visible.
+The person is standing in front of a flag, possibly posing for a picture or observing the flag.
+The person is standing in front of a building, possibly a house, and appears to be looking at something. They are wearing a black shirt and are positioned near a pole.
+The person is standing in a field, possibly in a forest, and looking at the camera. They are wearing a black shirt and appear to be posing for a picture.
+The person is playing a guitar, holding it up in the air, and appears to be enjoying the activity.
+The person is standing in front of a computer, possibly working or browsing the internet. They are wearing a sleeveless shirt, which suggests that they might be in a casual or relaxed environment.
+The person is standing in front of a camera, possibly posing for a picture or participating in a video recording.
+The person is sitting in a chair, holding a book, and appears to be reading.
+The person is standing in a room, holding a cell phone. They are likely engaged in a conversation or using the phone for some purpose, such as browsing the internet, checking messages, or using an app.

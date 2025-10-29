@@ -1,0 +1,143 @@
+PHÂN TÍCH THEO PATTERN BY TECHNICAL
+
+Pattern	Khoảng R-FBG (Min–Max)	Số lượng ảnh	Tỷ lệ (%)	R-HW (Min–Max)	Pixel Density (Min–Max)	Hue (Min–Max)	Saturation (Min–Max)	Brightness (Min–Max)	Mean (Min–Max)	Std (Min–Max)	Bounding Boxes (Min–Max)	Đặc điểm kỹ thuật
+R-FBG_1	0.034 → 0.083	5	0.09	2688x1520	1.000000 → 1.000000	0.000 → 179.000	0.000 → 255.000	0.000 → 255.000	51.844 → 118.268	39.361 → 74.145	1 → 2	Ảnh có nhiều nền (background), đối tượng nhỏ, sáng yếu; ít đối tượng người.
+R-FBG_2	0.084 → 0.133	595	10.39	2688x1520	1.000000 → 1.000000	0.000 → 179.000	0.000 → 255.000	0.000 → 255.000	63.330 → 130.165	41.098 → 82.184	1 → 7	Ảnh trung bình, có cả foreground và background rõ; số lượng đối tượng vừa phải.
+R-FBG_3	0.133 → 0.182	1108	19.35	2688x1520	1.000000 → 1.000000	0.000 → 179.000	0.000 → 255.000	0.000 → 255.000	70.468 → 131.382	39.798 → 76.624	1 → 7	Cân bằng sáng tốt, độ tương phản cao, số lượng đối tượng vừa phải.
+R-FBG_4	0.182 → 0.231	2544	44.42	2688x1520	1.000000 → 1.000000	0.000 → 179.000	0.000 → 255.000	0.000 → 255.000	77.194 → 132.428	41.660 → 76.883	1 → 16	Foreground chiếm đa số, ảnh sáng mạnh; nhiều đối tượng người (nhóm lớn nhất).
+R-FBG_5	0.231 → 0.280	1475	25.76	2688x1520	1.000000 → 1.000000	0.000 → 179.000	0.000 → 255.000	0.000 → 255.000	88.640 → 130.688	47.072 → 73.353	1 → 11	Gần như full foreground, rất ít background; nhiều đối tượng người, ảnh cận cảnh.
+
+
+Chỉ số	Giá trị / Khoảng	Đánh giá kỹ thuật			R-FBG_1
+Số lượng ảnh	5	0.09
+Tỷ lệ foreground	0.034 → 0.083	Tỷ lệ foreground rất thấp, ảnh chủ yếu là background
+R-HW (Height/Width)	2688x1520	Ảnh khung chuẩn HD, tỉ lệ 16:9, ổn định.
+Pixel Density	1.000000 → 1.000000	Mật độ điểm ảnh chuẩn, chất lượng ảnh ổn định
+Hue (Màu chủ đạo)	0.000 → 179.000	Gam màu rất rộng, toàn bộ dải màu sắc
+Saturation (Độ bão hòa)	0.000 → 255.000	Độ bão hòa màu cao, màu sắc rực rỡ
+Brightness (Độ sáng)	0.000 → 255.000	Độ sáng cao, ảnh sáng rõ
+Mean (Giá trị trung bình)	51.844 → 118.268	Giá trị trung bình trung bình-cao, ảnh sáng ổn định
+Std (Độ tương phản)	39.361 → 74.145	Độ tương phản cao, ảnh sắc nét
+Số bounding boxes	1 → 2	Số lượng đối tượng rất ít, nhiều ảnh có thể không có người
+
+
+Chỉ số	Giá trị / Khoảng	Đánh giá kỹ thuật			R-FBG_2
+Số lượng ảnh	595	10.39
+Tỷ lệ foreground	0.084 → 0.133	Tỷ lệ foreground thấp, background chiếm ưu thế
+R-HW (Height/Width)	2688x1520	Ảnh khung chuẩn HD, tỉ lệ 16:9, ổn định.
+Pixel Density	1.000000 → 1.000000	Mật độ điểm ảnh chuẩn, chất lượng ảnh ổn định
+Hue (Màu chủ đạo)	0.000 → 179.000	Gam màu rất rộng, toàn bộ dải màu sắc
+Saturation (Độ bão hòa)	0.000 → 255.000	Độ bão hòa màu cao, màu sắc rực rỡ
+Brightness (Độ sáng)	0.000 → 255.000	Độ sáng cao, ảnh sáng rõ
+Mean (Giá trị trung bình)	63.330 → 130.165	Giá trị trung bình cao, ảnh sáng tốt
+Std (Độ tương phản)	41.098 → 82.184	Độ tương phản rất cao, ảnh siêu sắc nét
+Số bounding boxes	1 → 7	Số lượng đối tượng trung bình, bố cục cân bằng
+
+
+Chỉ số	Giá trị / Khoảng	Đánh giá kỹ thuật			R-FBG_3
+Số lượng ảnh	1108	19.35
+Tỷ lệ foreground	0.133 → 0.182	Tỷ lệ foreground trung bình, cân bằng với background
+R-HW (Height/Width)	2688x1520	Ảnh khung chuẩn HD, tỉ lệ 16:9, ổn định.
+Pixel Density	1.000000 → 1.000000	Mật độ điểm ảnh chuẩn, chất lượng ảnh ổn định
+Hue (Màu chủ đạo)	0.000 → 179.000	Gam màu rất rộng, toàn bộ dải màu sắc
+Saturation (Độ bão hòa)	0.000 → 255.000	Độ bão hòa màu cao, màu sắc rực rỡ
+Brightness (Độ sáng)	0.000 → 255.000	Độ sáng cao, ảnh sáng rõ
+Mean (Giá trị trung bình)	70.468 → 131.382	Giá trị trung bình rất cao, ảnh rất sáng
+Std (Độ tương phản)	39.798 → 76.624	Độ tương phản cao, ảnh sắc nét
+Số bounding boxes	1 → 7	Số lượng đối tượng trung bình, bố cục cân bằng
+
+
+Chỉ số	Giá trị / Khoảng	Đánh giá kỹ thuật			R-FBG_4
+Số lượng ảnh	2544	44.42
+Tỷ lệ foreground	0.182 → 0.231	Tỷ lệ foreground cao, ảnh tập trung vào đối tượng chính
+R-HW (Height/Width)	2688x1520	Ảnh khung chuẩn HD, tỉ lệ 16:9, ổn định.
+Pixel Density	1.000000 → 1.000000	Mật độ điểm ảnh chuẩn, chất lượng ảnh ổn định
+Hue (Màu chủ đạo)	0.000 → 179.000	Gam màu rất rộng, toàn bộ dải màu sắc
+Saturation (Độ bão hòa)	0.000 → 255.000	Độ bão hòa màu cao, màu sắc rực rỡ
+Brightness (Độ sáng)	0.000 → 255.000	Độ sáng cao, ảnh sáng rõ
+Mean (Giá trị trung bình)	77.194 → 132.428	Giá trị trung bình rất cao, ảnh rất sáng
+Std (Độ tương phản)	41.660 → 76.883	Độ tương phản cao, ảnh sắc nét
+Số bounding boxes	1 → 16	Số lượng đối tượng nhiều, bố cục phong phú
+
+
+Chỉ số	Giá trị / Khoảng	Đánh giá kỹ thuật			R-FBG_5
+Số lượng ảnh	1475	25.76
+Tỷ lệ foreground	0.231 → 0.280	Tỷ lệ foreground rất cao, ảnh cận cảnh hoặc đối tượng lớn
+R-HW (Height/Width)	2688x1520	Ảnh khung chuẩn HD, tỉ lệ 16:9, ổn định.
+Pixel Density	1.000000 → 1.000000	Mật độ điểm ảnh chuẩn, chất lượng ảnh ổn định
+Hue (Màu chủ đạo)	0.000 → 179.000	Gam màu rất rộng, toàn bộ dải màu sắc
+Saturation (Độ bão hòa)	0.000 → 255.000	Độ bão hòa màu cao, màu sắc rực rỡ
+Brightness (Độ sáng)	0.000 → 255.000	Độ sáng cao, ảnh sáng rõ
+Mean (Giá trị trung bình)	88.640 → 130.688	Giá trị trung bình rất cao, ảnh rất sáng
+Std (Độ tương phản)	47.072 → 73.353	Độ tương phản rất cao, ảnh siêu sắc nét
+Số bounding boxes	1 → 11	Số lượng đối tượng nhiều, bố cục phong phú
+
+
+Nhóm	Khoảng R-FBG	Nhận định	Ứng dụng thực tế	Đề xuất	Đánh giá chung
+R-FBG_1	0.034 – 0.083	Ảnh có nhiều nền (background), đối tượng nhỏ hoặc xa, sáng yếu, mật độ chi tiết thấp.	Dùng cho mô hình học cảnh rộng hoặc xa (context scenes).	Tăng sáng (brightness augmentation) hoặc crop foreground để cân bằng dataset.
+R-FBG_2	0.083 – 0.133	Ảnh trung bình, foreground bắt đầu rõ hơn, màu sắc tự nhiên, ánh sáng ổn định.	Phù hợp cho training cơ bản, đặc trưng rõ, không nhiễu sáng.	Giữ nguyên tỷ lệ nhóm này làm baseline huấn luyện.
+R-FBG_3	0.133 – 0.182	Ảnh cân bằng sáng tốt, độ tương phản rõ, màu sắc trung tính và ổn định.	Dùng làm baseline training subset, dữ liệu ổn định, ánh sáng tốt.	Fine-tune mô hình chính trên nhóm này; duy trì phân bố sáng/màu gốc.
+R-FBG_4	0.182 – 0.231	Ảnh thuộc nhóm foreground chiếm ưu thế, ánh sáng mạnh, màu sắc rực rỡ.	Dành cho close-up training hoặc crowded-object detection.	Đây là vùng ảnh có độ rõ cao, thích hợp cho các tác vụ phát hiện, phân loại và nhận diện chi tiết.
+R-FBG_5	0.231 – 0.280	Thể hiện cảnh cận chủ thể (close shot) hoặc nhiều người ở khoảng cách gần.	Dùng làm nhóm kiểm thử độ bền mô hình (robustness test).	Không nên huấn luyện nhiều; chỉ dùng cho validation/test.
+
+
+PHÂN TÍCH THEO PATTERN BY SCENE
+
+Loại áo (Type)	Số lượng (Count)	Tỷ lệ (%)	Màu phổ biến	Ghi chú kỹ thuật		Shirt
+T-shirt / Shirt	~15981	96	Black (41%), White (23%), Bright(11%)	Dạng phổ biến nhất, bias mạnh về màu tối.
+Other (<5%)	~635	4	Red, Blue, Yellow, White, Black, Brown, Green, Orange, Pink, Purple, Gray, Beige, Cream, Slate, Silver, Bronze, Gold, Ivory, Charcoal, Burgundy, Maroon, Navy Blue, Olive Green, Teal, Plum, Aubergine, Wine Red, Pastel Pink, Baby Pink, Sky Blue, Mint Green, Lavender, Pale Yellow, Off-White, Cobalt Blue, Neon Pink, Lemon Yellow, Turquoise, Coral, Smoke Gray, Earth Brown, Clay Brown	Gom nhóm các loại vest, hoodie, jacket, sweater, dress...
+
+
+Loại quần (Type)	Số lượng (Count)	Tỷ lệ (%)	Màu phổ biến	Ghi chú kỹ thuật		Pants
+Pants / Jeans >50%	~16021	96	Black (61%), Blue (30%), Gray (4%)	Loại quần dài phổ biến, bias màu tối.
+Other (50% - >~5%/ea type)	~595	4	Red, Blue, Yellow, White, Black, Brown, Green, Orange, Pink, Purple, Gray, Beige, Cream, Slate, Silver, Bronze, Gold, Ivory, Charcoal, Burgundy, Maroon, Navy Blue, Olive Green, Teal, Plum, Aubergine, Wine Red, Pastel Pink, Baby Pink, Sky Blue, Mint Green, Lavender, Pale Yellow, Off-White, Cobalt Blue, Neon Pink, Lemon Yellow, Turquoise, Coral, Smoke Gray, Earth Brown, Clay Brown	Gom nhóm: cargo pants, shorts, khaki, dress pants, etc.
+
+
+Loại mũ (Type)	Số lượng (Count)	Tỷ lệ (%) (trong nhóm Yes)	Màu phổ biến	Ghi chú kỹ thuật		Hat
+Hard Hat / Helmet	2019	96	White (42%), Black (26%)...	Liên quan PPE, xuất hiện ở cảnh công trường.
+Other (<5%)	1019	4	Yellow, Blue, Brown	Gom nhóm baseball, cowboy, other casual hats.
+
+
+Trạng thái	Số lượng (Count)	Tỷ lệ (%)	Màu phổ biến	Môi trường phổ biến	Ghi chú kỹ thuật	Mask
+Yes	515	3	White, Black	Indoor (Coffee, Office)	Hiếm, chủ yếu trong nhà, dễ bị bias context.
+No	15536	97	—	Outdoor	Mặc định không có khẩu trang.
+
+
+Trạng thái	Số lượng (Count)	Tỷ lệ (%)	Màu phổ biến	Ghi chú kỹ thuật		Gloves
+Yes	324	2	Grey,Black
+No	15727	98	—
+
+
+Hoạt động (Action)	Số lượng (Count)	Tỷ lệ (%)	Môi trường phổ biến	Ghi chú kỹ thuật		Pose
+Standing	0	0	All Cameras	Dáng chủ đạo, dễ detect.
+Sitting	0	0	Indoor	Hành vi tĩnh, phù hợp human pose.
+Laying	0	0.0	Outdoor	Hành vi khó nhận diện
+Unknown	16616	100	Mixed	LLaVA không phân loại được pose cụ thể - cần cải thiện prompt hoặc model.
+
+
+Camera (View)	Số lượng (Count)	Tỷ lệ (%)	Môi trường	Ghi chú kỹ thuật		Camera View
+CAM-01	753	21.44%	OUTDOOR
+CAM-03	316	9.00%	INDOOR
+CAM-04	454	12.93%	INDOOR
+CAM-05	16	0.46%	INDOOR
+CAM-07	354	10.08%	INDOOR
+CAM-10	844	24.03%	INDOOR
+CAM-11	221	6.29%	INDOOR
+CAM-13	554	15.77%	INDOOR
+
+
+Nhóm	Số loại chính	Tổng mẫu	Tỷ lệ nhóm phụ (<5%)	Bias chính		Overral
+Shirt	1025	16,616	5.80%	Màu tối, T-shirt.
+Pants	471	16,616	6.10%	Màu đen/xanh, quần dài.
+Hat	7	2,019	31.60%	PPE (helmet, hard hat).
+Mask	1	515	1.80%	Indoor bias.
+Gloves	1	324	3.10%	PPE.
+Activity	3	16,616	19.50%	Standing/Walking bias.
+Camera	8	3,512	32.20%	Outdoor (CAM-A).
+
+
+GHI CHÚ VỀ DỮ LIỆU:
+- Hue, Saturation, Brightness có cùng khoảng giá trị (0-179, 0-255, 0-255) cho tất cả nhóm - cần kiểm tra lại thuật toán tính toán
+- Pixel Density đều là 1.000000 - có thể do lỗi tính toán hoặc dữ liệu gốc
+- Pose analysis: 100% Unknown - LLaVA model cần cải thiện prompt hoặc sử dụng model khác
+- R-FBG phân bố thực tế: 0.034-0.280 (chỉ 2/5 khoảng lý thuyết có dữ liệu)

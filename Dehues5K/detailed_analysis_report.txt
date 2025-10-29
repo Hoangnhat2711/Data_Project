@@ -1,0 +1,53 @@
+PHÂN TÍCH CHI TIẾT TỪ CÂU MÔ TẢ
+================================================================================
+
+PHÂN TÍCH ÁO (SHIRT) - CHI TIẾT
+--------------------------------------------------
+Loại áo	Số lượng	Tỷ lệ (%)
+black shirt	4812	28.91%
+orange shirt	2109	12.67%
+red shirt	1994	11.98%
+blue shirt	1890	11.35%
+white shirt	1645	9.88%
+yellow shirt	1056	6.34%
+brown shirt	979	5.88%
+shirt	646	3.88%
+green shirt	464	2.79%
+purple shirt	377	2.26%
+
+PHÂN TÍCH QUẦN (PANTS) - CHI TIẾT
+--------------------------------------------------
+Loại quần	Số lượng	Tỷ lệ (%)
+black pants	5965	35.83%
+blue jeans	3528	21.19%
+orange pants	2922	17.55%
+red pants	1031	6.19%
+pants	737	4.43%
+brown pants	568	3.41%
+white pants	459	2.76%
+yellow pants	280	1.68%
+purple pants	275	1.65%
+green pants	236	1.42%
+
+PHÂN TÍCH HOẠT ĐỘNG (ACTIVITY) - CHI TIẾT
+--------------------------------------------------
+Hoạt động	Số lượng	Tỷ lệ (%)
+standing	8683	52.16%
+sitting	3743	22.49%
+walking	1289	7.74%
+unknown	1006	6.04%
+holding	898	5.39%
+looking	579	3.48%
+working	257	1.54%
+lying	116	0.70%
+sleeping	34	0.20%
+reading	12	0.07%
+
+PHÂN TÍCH TƯ THẾ (POSE) - CHI TIẾT
+--------------------------------------------------
+Tư thế	Số lượng	Tỷ lệ (%)
+standing	10003	60.09%
+sitting	3723	22.37%
+unknown	2401	14.42%
+lying	519	3.12%
+

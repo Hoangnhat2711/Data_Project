@@ -1,0 +1,259 @@
+Trong file hướng dẫn 2 này là 1 cấu trúc mẫu report mà mentor tôi yêu cầu làm theo hãy xem để tham khảo bây giờ hãy dựa vào file Dehues5K/Final_ImageCaptioning_fixed.csv và  đường dẫn ảnh trên Google Colab để tạo ra 1 bảng thống kê các tham số cần thiết cho từng ảnh theo thứ tự ảnh trong file csv train và test là analyze_technique.csv đã merg rồi sau này mình phân tích cái analyze_technique.csv để viết report sau /content/drive/MyDrive/Deheus-Data/Dehues5K/Dehues/Final_ImageCaptioning_fixed.csv Và tạo 1 folder chứa tất cả các ảnh train và test đã đổi theo tên convert nhé
+												
+Pattern	Khoảng R-FBG (Min–Max)	Số lượng ảnh	Tỷ lệ (%)	R-HW (Min–Max)	Pixel Density (Min–Max)	Hue (Min–Max)	Saturation (Min–Max)	Brightness (Min–Max)	Mean (Min–Max)	Std (Min–Max)	Bounding Boxes (Min–Max)	Đặc điểm kỹ thuật
+R-FBG_1	0.159 → 0.278	108	3.59	1920x1080	0.0025049999821931124 → 0.004540000110864639	37.79100036621094 → 98.24099731445312	30.069000244140625 → 94.13899993896484	79.1719970703125 → 127.31999969482422	0.277 → 0.438	0.155 → 0.298	0 → 6	Ảnh có nhiều nền (background), đối tượng nhỏ, sáng yếu; pixel density thấp → vùng ít chi tiết.
+R-FBG_2	0.278 → 0.396	775	25.77	1920x1080	0.0013559999642893672 → 0.008004000410437584	0.0 → 107.5	0.0 → 109.3219985961914	85.03500366210938 → 137.48899841308594	0.3 → 0.504	0.062 → 0.323	0 → 30	Ảnh trung bình, có cả foreground và background rõ; độ bão hòa màu tăng nhẹ; sáng hơn.
+R-FBG_3	0.396 → 0.515	1313	43.66	1920x1080	0.0008800000068731606 → 0.006457999814301729	0.0 → 90.8550033569336	0.0 → 136.66900634765625	92.25599670410156 → 146.06500244140625	0.325 → 0.508	0.086 → 0.315	0 → 38	Cân bằng sáng tốt, độ tương phản cao, bão hòa màu ổn định — nhóm phổ biến nhất (chiếm ~40%).
+R-FBG_4	0.515 → 0.633	781	25.97	1920x1080	0.0012610000558197498 → 0.00710699986666441	0.0 → 86.68900299072266	0.0 → 112.11399841308594	103.21900177001953 → 144.031005859375	0.397 → 0.513	0.074 → 0.277	0 → 29	Foreground chiếm đa số, ảnh sáng mạnh; đối tượng lớn, có thể là cận cảnh người hoặc vật.
+R-FBG_5	0.633 → 0.751	30	1	1920x1080	0.0024900001008063555 → 0.004985000006854534	57.757999420166016 → 74.38099670410156	19.514999389648438 → 61.202999114990234	119.177001953125 → 130.61900329589844	0.438 → 0.497	0.141 → 0.226	0 → 9	Gần như full foreground, rất ít background; ảnh rõ, sáng cao, thường là close-up hoặc khung hẹp.
+												
+												
+Chỉ số	Giá trị / Khoảng	Đánh giá kỹ thuật			R-FBG_1							
+Số lượng ảnh	108	3.59										
+Tỷ lệ foreground	0.159 → 0.278	Foreground rất ít, phần lớn ảnh là background										
+R-HW (Height/Width)	1920×1080	Ảnh khung chuẩn HD, tỉ lệ 16:9, ổn định.										
+Pixel Density	0.002504 → 0.004540	Rất thấp, thể hiện vùng ảnh ít chi tiết, nền trống hoặc mờ.										
+Hue (Màu chủ đạo)	37.79 → 98.24	Gam màu nghiêng về vàng–xanh nhạt, tông trung tính.										
+Saturation (Độ bão hòa)	30.07 → 94.14	Độ bão hòa thấp → màu dịu, thiên về vùng sáng hoặc mờ.										
+Brightness (Độ sáng)	79.72 → 137.32	Ánh sáng trung bình–cao, nhưng thiếu tương phản vùng tối.										
+Std (Độ tương phản)	"0.277 → 0.438
+0.155 → 0.298"	"Mức sáng pixel ở mức thấp–trung bình.
+Biến thiên sáng thấp → ảnh đồng đều, ít tương phản."										
+Số bounding boxes	0 → 6	Số lượng đối tượng rất ít, nhiều ảnh có thể không có người.										
+												
+												
+Chỉ số	Giá trị / Khoảng	Đánh giá kỹ thuật			R-FBG_2							
+Số lượng ảnh	775	25.77										
+Foreground ratio	0.278 → 0.396	Foreground chiếm diện tích trung bình, xuất hiện rõ hơn so với R-FBG_1.										
+R-HW	1920×1080	Ảnh khung chuẩn HD, tỉ lệ 16:9, ổn định.										
+Pixel Density	0.001355 → 0.008004	Trung bình, thể hiện vùng ảnh có chi tiết hơn, độ phức tạp hình ảnh tăng nhẹ.										
+Hue	0.0 → 107.5	Dải màu rộng, xuất hiện cả vùng đỏ, vàng và xanh nhạt.										
+Saturation	0.0 → 139.39	Độ bão hòa cao hơn nhóm 1 → màu sắc sống động hơn, ánh sáng rõ hơn.										
+Brightness	85.05 → 137.49	Mức sáng khá tốt, ánh sáng đều và ổn định, ít vùng tối.										
+"Std
+Mean"	"0.3 → 0.504
+0.062 → 0.323"	"Mức sáng trung bình tăng, biểu thị ảnh sáng rõ và rõ chi tiết hơn.
+Biến thiên sáng cao hơn → ảnh có độ tương phản vừa phải."										
+Số bounding boxes	0 → 30	Có sự xuất hiện của nhiều đối tượng, bố cục phong phú hơn.										
+												
+												
+Chỉ số	Giá trị / Khoảng	Đánh giá kỹ thuật			R-FBG_3							
+Số lượng ảnh	1313	43.66										
+Foreground ratio	0.396 → 0.515	Foreground và background cân bằng — khung cảnh có chủ thể rõ nhưng vẫn giữ bối cảnh.										
+R-HW	1920×1080	Ảnh khung chuẩn HD, tỉ lệ 16:9, ổn định.										
+Pixel Density	0.0008 → 0.0046	Mức trung bình, phản ánh ảnh có chi tiết vừa đủ, không bị quá nhiễu.										
+Hue	0.0 → 99.85	Dải màu trung tính, có cả gam ấm và lạnh — màu tự nhiên.										
+Saturation	0.0 → 136.67	Bão hòa trung bình → màu sắc tự nhiên, không quá đậm.										
+Brightness	92.26 → 146.06	Sáng tốt, độ chênh sáng cao → vùng sáng rõ nét, độ tương phản mạnh.										
+Std	"0.325 → 0.508
+0.086 → 0.315"	"Giá trị sáng trung bình cao hơn → hình ảnh rõ, độ sáng ổn định.
+Biến thiên sáng vừa phải → ảnh có độ nổi khối, không phẳng."										
+Số bounding boxes	0 → 38	Số lượng đối tượng đa dạng, có nhiều người hoặc vật trong cùng khung hình.										
+												
+												
+Chỉ số	Giá trị / Khoảng	Đánh giá kỹ thuật			R-FBG_4							
+Số lượng ảnh	781	25.97										
+Foreground ratio	0.515 → 0.633	Foreground chiếm đa số, chủ thể rõ ràng và nổi bật										
+R-HW	1920×1080	Ảnh khung chuẩn HD, tỉ lệ 16:9, ổn định.										
+Pixel Density	0.0012 → 0.0070	Cao hơn nhóm trước → hình ảnh chi tiết, nhiều thông tin vùng foreground.										
+Hue	0.0 → 86.68	Tông màu ấm hơn (đỏ–vàng), thể hiện ánh sáng nhân tạo hoặc trong nhà.										
+Saturation	0.0 → 112.11	Bão hòa cao → màu sắc tươi, chủ thể nổi bật trên nền.										
+Brightness	103.22 → 144.03	Ánh sáng mạnh, ít vùng tối, có thể xuất hiện phản sáng cục bộ.										
+Std	"0.397 → 0.513
+0.074 → 0.277"	"Mức sáng cao → ảnh tổng thể sáng, rõ chi tiết.
+Độ biến thiên sáng vừa phải → ảnh có độ nổi khối tốt, không bị cháy sáng."										
+Số bounding boxes	0 → 29	Có thể nhiều người hoặc vật lớn trong khung, foreground chiếm gần hết ảnh.										
+												
+												
+Chỉ số	Giá trị / Khoảng	Đánh giá kỹ thuật			R-FBG_5							
+Số lượng ảnh	30	1										
+Foreground ratio	0.633 → 0.751	Foreground gần như chiếm toàn bộ ảnh, background rất ít hoặc không có.										
+R-HW	1920×1080	Ảnh khung chuẩn HD, tỉ lệ 16:9, ổn định.										
+Pixel Density	0.0024 → 0.0049	Cao, biểu thị vùng foreground có nhiều chi tiết và biên rõ.										
+Hue	57.76 → 74.38	Nghiêng về gam màu vàng–xanh lá, thể hiện ánh sáng mạnh, tự nhiên.										
+Saturation	19.51 → 61.20	Độ bão hòa vừa phải, không quá rực → ảnh sáng nhưng không chói.										
+Brightness	119.18 → 130.61	Rất sáng, vùng sáng phủ gần toàn khung, ít vùng tối.										
+Std	"0.438 → 0.497
+0.141 → 0.226"	"Mức sáng cao, đồng đều → ánh sáng mạnh nhưng vẫn kiểm soát được.
+Độ biến thiên sáng thấp → ảnh đều, không chênh lệch nhiều giữa các vùng."										
+Số bounding boxes	0 → 9	Ít đối tượng nhưng chiếm phần lớn ảnh — thường là cận cảnh người hoặc vật thể chính.										
+												
+												
+Nhóm	Khoảng R-FBG	Nhận định	Ứng dụng thực tế	Đề xuất	Đánh giá chung							
+R-FBG_1	0.159 – 0.278	Ảnh có nhiều nền (background), đối tượng nhỏ hoặc xa, sáng yếu, mật độ chi tiết thấp.	Dùng cho mô hình học cảnh rộng hoặc xa (context scenes).	Tăng sáng (brightness augmentation) hoặc crop foreground để cân bằng dataset.								
+R-FBG_2	0.278 – 0.396	Ảnh trung bình, foreground bắt đầu rõ hơn, màu sắc tự nhiên, ánh sáng ổn định, độ bão hòa tăng nhẹ.	Phù hợp cho training cơ bản, đặc trưng rõ, không nhiễu sáng.	Giữ nguyên tỷ lệ nhóm này làm baseline huấn luyện.								
+R-FBG_3	0.396 – 0.515	Ảnh cân bằng sáng tốt, độ tương phản rõ, màu sắc trung tính và ổn định.	Dùng làm baseline training subset, dữ liệu ổn định, ánh sáng tốt.	Fine-tune mô hình chính trên nhóm này; duy trì phân bố sáng/màu gốc.								
+R-FBG_4	0.515 – 0.633	Ảnh thuộc nhóm foreground chiếm ưu thế, ánh sáng mạnh, màu sắc rực rỡ,	Dành cho close-up training hoặc crowded-object detection.	Đây là vùng ảnh có độ rõ cao, thích hợp cho các tác vụ phát hiện, phân loại và nhận diện chi tiết.								
+R-FBG_5	0.633 – 0.751	thể hiện cảnh cận chủ thể (close shot) hoặc nhiều người ở khoảng cách gần.	Dùng làm nhóm kiểm thử độ bền mô hình (robustness test).	Không nên huấn luyện nhiều; chỉ dùng cho validation/test.								
+												
+
+Sau đó tôi đã chạy code này để có các thông số cần thiết cho từng ảnh để sau này phân tích csv đó cho ra các kết quả như form mẫu trên                                                
+Và đây cjinhs là kết quả chạy được tôi đã tải trên Google Colab về Dehues5K/analyze_technique.csv
+Đây là mẫu name_converted,image_filename,dataset_type,r_hw,pixel_density,hue_min,hue_max,hue_mean,saturation_min,saturation_max,saturation_mean,brightness_min,brightness_max,brightness_mean,mean_overall,std_overall,r_fbg,bbox_count
+DHS5K_0001,train_D01_20250806125835_000043.jpg,train,2688x1520,1.0,0,179,81.00872689536341,0,255,41.680386268405385,0,255,116.59182746906329,108.53884434393274,66.24958567740497,0.25960139606829574,6
+DHS5K_0002,train_D01_20250806125835_000096.jpg,train,2688x1520,1.0,0,179,78.61377197877506,0,255,40.038792537985586,0,255,114.34009143953634,106.52439040309106,64.14112065065939,0.2624894756422306,8
+DHS5K_0003,train_D01_20250806125835_000218.jpg,train,2688x1520,1.0,0,179,79.88957868303571,0,255,38.4478750587406,0,255,114.28824673989662,106.64796537241541,63.33195816492963,0.25686848958333336,6
+DHS5K_0004,train_D01_20250806125835_000403.jpg,train,2688x1520,1.0,0,179,79.79660210095551,0,255,38.97387683074874,0,255,116.02949267700501,108.28229125874581,63.99858327890772,0.26026271734022555,9
+DHS5K_0005,train_D01_20250806125835_000433.jpg,train,2688x1520,1.0,0,179,77.32938914669487,0,255,38.63774132597118,0,255,120.35603584155702,112.56273879686195,65.22639253584806,0.26442571271929827,9
+DHS5K_0006,train_D01_20250806125835_000467.jpg,train,2688x1520,1.0,0,179,84.96659030388471,0,255,41.071337768248746,0,255,122.2440860451911,114.13333382283834,67.78389102130447,0.2586507773339599,5
+...
+DHS5K_5723,testD13_20250813145206_045.jpg,test,2688x1520,1.0,0,179,62.360645020755015,0,255,36.14538519149436,0,255,138.06571922971492,128.16812898130743,42.09418453057154,0.15334650101817043,2
+DHS5K_5724,testD13_20250813145206_046.jpg,test,2688x1520,1.0,0,179,63.41879136317356,0,255,35.899525669642856,0,255,139.5129616032268,129.66442530479847,42.84206109554461,0.1832016564849624,2
+DHS5K_5725,testD13_20250813145206_047.jpg,test,2688x1520,1.0,0,179,65.17958764097745,0,255,34.940227766682334,0,255,138.97882646068297,129.41736682200295,42.78026025249867,0.18124314692982457,2
+DHS5K_5726,testD13_20250813145206_048.jpg,test,2688x1520,1.0,0,179,65.89139890742481,0,255,35.58682228031015,1,255,136.32610383380324,126.6362644077642,42.0996786416136,0.14918301613408522,2
+DHS5K_5727,testD13_20250813145206_049.jpg,test,2688x1520,1.0,0,179,64.44954476033834,0,255,35.201009848840854,0,255,135.01997767857142,125.66192001814431,42.41744204614436,0.17563219572368421,2
+
+
+Hãy dựa vào 2 file này trên local để viết code Python phân tích sao đó rồi ra 1 tài liệu báo cáo theo mẫu sau trên local nhé
+PHÂN TÍCH THEO PATTERN BY TECHNICAL												
+												
+Pattern	Khoảng R-FBG (Min–Max)	Số lượng ảnh	Tỷ lệ (%)	R-HW (Min–Max)	Pixel Density (Min–Max)	Hue (Min–Max)	Saturation (Min–Max)	Brightness (Min–Max)	Mean (Min–Max)	Std (Min–Max)	Bounding Boxes (Min–Max)	Đặc điểm kỹ thuật
+R-FBG_1	0.159 → 0.278	108	3.59	1920x1080	0.0025049999821931124 → 0.004540000110864639	37.79100036621094 → 98.24099731445312	30.069000244140625 → 94.13899993896484	79.1719970703125 → 127.31999969482422	0.277 → 0.438	0.155 → 0.298	0 → 6	Ảnh có nhiều nền (background), đối tượng nhỏ, sáng yếu; pixel density thấp → vùng ít chi tiết.
+R-FBG_2	0.278 → 0.396	775	25.77	1920x1080	0.0013559999642893672 → 0.008004000410437584	0.0 → 107.5	0.0 → 109.3219985961914	85.03500366210938 → 137.48899841308594	0.3 → 0.504	0.062 → 0.323	0 → 30	Ảnh trung bình, có cả foreground và background rõ; độ bão hòa màu tăng nhẹ; sáng hơn.
+R-FBG_3	0.396 → 0.515	1313	43.66	1920x1080	0.0008800000068731606 → 0.006457999814301729	0.0 → 90.8550033569336	0.0 → 136.66900634765625	92.25599670410156 → 146.06500244140625	0.325 → 0.508	0.086 → 0.315	0 → 38	Cân bằng sáng tốt, độ tương phản cao, bão hòa màu ổn định — nhóm phổ biến nhất (chiếm ~40%).
+R-FBG_4	0.515 → 0.633	781	25.97	1920x1080	0.0012610000558197498 → 0.00710699986666441	0.0 → 86.68900299072266	0.0 → 112.11399841308594	103.21900177001953 → 144.031005859375	0.397 → 0.513	0.074 → 0.277	0 → 29	Foreground chiếm đa số, ảnh sáng mạnh; đối tượng lớn, có thể là cận cảnh người hoặc vật.
+R-FBG_5	0.633 → 0.751	30	1	1920x1080	0.0024900001008063555 → 0.004985000006854534	57.757999420166016 → 74.38099670410156	19.514999389648438 → 61.202999114990234	119.177001953125 → 130.61900329589844	0.438 → 0.497	0.141 → 0.226	0 → 9	Gần như full foreground, rất ít background; ảnh rõ, sáng cao, thường là close-up hoặc khung hẹp.
+												
+												
+Chỉ số	Giá trị / Khoảng	Đánh giá kỹ thuật			R-FBG_1							
+Số lượng ảnh	108	3.59										
+Tỷ lệ foreground	0.159 → 0.278	Foreground rất ít, phần lớn ảnh là background										
+R-HW (Height/Width)	1920×1080	Ảnh khung chuẩn HD, tỉ lệ 16:9, ổn định.										
+Pixel Density	0.002504 → 0.004540	Rất thấp, thể hiện vùng ảnh ít chi tiết, nền trống hoặc mờ.										
+Hue (Màu chủ đạo)	37.79 → 98.24	Gam màu nghiêng về vàng–xanh nhạt, tông trung tính.										
+Saturation (Độ bão hòa)	30.07 → 94.14	Độ bão hòa thấp → màu dịu, thiên về vùng sáng hoặc mờ.										
+Brightness (Độ sáng)	79.72 → 137.32	Ánh sáng trung bình–cao, nhưng thiếu tương phản vùng tối.										
+Std (Độ tương phản)	"0.277 → 0.438
+0.155 → 0.298"	"Mức sáng pixel ở mức thấp–trung bình.
+Biến thiên sáng thấp → ảnh đồng đều, ít tương phản."										
+Số bounding boxes	0 → 6	Số lượng đối tượng rất ít, nhiều ảnh có thể không có người.										
+												
+												
+Chỉ số	Giá trị / Khoảng	Đánh giá kỹ thuật			R-FBG_2							
+Số lượng ảnh	775	25.77										
+Foreground ratio	0.278 → 0.396	Foreground chiếm diện tích trung bình, xuất hiện rõ hơn so với R-FBG_1.										
+R-HW	1920×1080	Ảnh khung chuẩn HD, tỉ lệ 16:9, ổn định.										
+Pixel Density	0.001355 → 0.008004	Trung bình, thể hiện vùng ảnh có chi tiết hơn, độ phức tạp hình ảnh tăng nhẹ.										
+Hue	0.0 → 107.5	Dải màu rộng, xuất hiện cả vùng đỏ, vàng và xanh nhạt.										
+Saturation	0.0 → 139.39	Độ bão hòa cao hơn nhóm 1 → màu sắc sống động hơn, ánh sáng rõ hơn.										
+Brightness	85.05 → 137.49	Mức sáng khá tốt, ánh sáng đều và ổn định, ít vùng tối.										
+"Std
+Mean"	"0.3 → 0.504
+0.062 → 0.323"	"Mức sáng trung bình tăng, biểu thị ảnh sáng rõ và rõ chi tiết hơn.
+Biến thiên sáng cao hơn → ảnh có độ tương phản vừa phải."										
+Số bounding boxes	0 → 30	Có sự xuất hiện của nhiều đối tượng, bố cục phong phú hơn.										
+												
+												
+Chỉ số	Giá trị / Khoảng	Đánh giá kỹ thuật			R-FBG_3							
+Số lượng ảnh	1313	43.66										
+Foreground ratio	0.396 → 0.515	Foreground và background cân bằng — khung cảnh có chủ thể rõ nhưng vẫn giữ bối cảnh.										
+R-HW	1920×1080	Ảnh khung chuẩn HD, tỉ lệ 16:9, ổn định.										
+Pixel Density	0.0008 → 0.0046	Mức trung bình, phản ánh ảnh có chi tiết vừa đủ, không bị quá nhiễu.										
+Hue	0.0 → 99.85	Dải màu trung tính, có cả gam ấm và lạnh — màu tự nhiên.										
+Saturation	0.0 → 136.67	Bão hòa trung bình → màu sắc tự nhiên, không quá đậm.										
+Brightness	92.26 → 146.06	Sáng tốt, độ chênh sáng cao → vùng sáng rõ nét, độ tương phản mạnh.										
+Std	"0.325 → 0.508
+0.086 → 0.315"	"Giá trị sáng trung bình cao hơn → hình ảnh rõ, độ sáng ổn định.
+Biến thiên sáng vừa phải → ảnh có độ nổi khối, không phẳng."										
+Số bounding boxes	0 → 38	Số lượng đối tượng đa dạng, có nhiều người hoặc vật trong cùng khung hình.										
+												
+												
+Chỉ số	Giá trị / Khoảng	Đánh giá kỹ thuật			R-FBG_4							
+Số lượng ảnh	781	25.97										
+Foreground ratio	0.515 → 0.633	Foreground chiếm đa số, chủ thể rõ ràng và nổi bật										
+R-HW	1920×1080	Ảnh khung chuẩn HD, tỉ lệ 16:9, ổn định.										
+Pixel Density	0.0012 → 0.0070	Cao hơn nhóm trước → hình ảnh chi tiết, nhiều thông tin vùng foreground.										
+Hue	0.0 → 86.68	Tông màu ấm hơn (đỏ–vàng), thể hiện ánh sáng nhân tạo hoặc trong nhà.										
+Saturation	0.0 → 112.11	Bão hòa cao → màu sắc tươi, chủ thể nổi bật trên nền.										
+Brightness	103.22 → 144.03	Ánh sáng mạnh, ít vùng tối, có thể xuất hiện phản sáng cục bộ.										
+Std	"0.397 → 0.513
+0.074 → 0.277"	"Mức sáng cao → ảnh tổng thể sáng, rõ chi tiết.
+Độ biến thiên sáng vừa phải → ảnh có độ nổi khối tốt, không bị cháy sáng."										
+Số bounding boxes	0 → 29	Có thể nhiều người hoặc vật lớn trong khung, foreground chiếm gần hết ảnh.										
+												
+												
+Chỉ số	Giá trị / Khoảng	Đánh giá kỹ thuật			R-FBG_5							
+Số lượng ảnh	30	1										
+Foreground ratio	0.633 → 0.751	Foreground gần như chiếm toàn bộ ảnh, background rất ít hoặc không có.										
+R-HW	1920×1080	Ảnh khung chuẩn HD, tỉ lệ 16:9, ổn định.										
+Pixel Density	0.0024 → 0.0049	Cao, biểu thị vùng foreground có nhiều chi tiết và biên rõ.										
+Hue	57.76 → 74.38	Nghiêng về gam màu vàng–xanh lá, thể hiện ánh sáng mạnh, tự nhiên.										
+Saturation	19.51 → 61.20	Độ bão hòa vừa phải, không quá rực → ảnh sáng nhưng không chói.										
+Brightness	119.18 → 130.61	Rất sáng, vùng sáng phủ gần toàn khung, ít vùng tối.										
+Std	"0.438 → 0.497
+0.141 → 0.226"	"Mức sáng cao, đồng đều → ánh sáng mạnh nhưng vẫn kiểm soát được.
+Độ biến thiên sáng thấp → ảnh đều, không chênh lệch nhiều giữa các vùng."										
+Số bounding boxes	0 → 9	Ít đối tượng nhưng chiếm phần lớn ảnh — thường là cận cảnh người hoặc vật thể chính.										
+												
+												
+Nhóm	Khoảng R-FBG	Nhận định	Ứng dụng thực tế	Đề xuất	Đánh giá chung							
+R-FBG_1	0.159 – 0.278	Ảnh có nhiều nền (background), đối tượng nhỏ hoặc xa, sáng yếu, mật độ chi tiết thấp.	Dùng cho mô hình học cảnh rộng hoặc xa (context scenes).	Tăng sáng (brightness augmentation) hoặc crop foreground để cân bằng dataset.								
+R-FBG_2	0.278 – 0.396	Ảnh trung bình, foreground bắt đầu rõ hơn, màu sắc tự nhiên, ánh sáng ổn định, độ bão hòa tăng nhẹ.	Phù hợp cho training cơ bản, đặc trưng rõ, không nhiễu sáng.	Giữ nguyên tỷ lệ nhóm này làm baseline huấn luyện.								
+R-FBG_3	0.396 – 0.515	Ảnh cân bằng sáng tốt, độ tương phản rõ, màu sắc trung tính và ổn định.	Dùng làm baseline training subset, dữ liệu ổn định, ánh sáng tốt.	Fine-tune mô hình chính trên nhóm này; duy trì phân bố sáng/màu gốc.								
+R-FBG_4	0.515 – 0.633	Ảnh thuộc nhóm foreground chiếm ưu thế, ánh sáng mạnh, màu sắc rực rỡ,	Dành cho close-up training hoặc crowded-object detection.	Đây là vùng ảnh có độ rõ cao, thích hợp cho các tác vụ phát hiện, phân loại và nhận diện chi tiết.								
+R-FBG_5	0.633 – 0.751	thể hiện cảnh cận chủ thể (close shot) hoặc nhiều người ở khoảng cách gần.	Dùng làm nhóm kiểm thử độ bền mô hình (robustness test).	Không nên huấn luyện nhiều; chỉ dùng cho validation/test.								
+												
+PHÂN TÍCH THEO PATTERN BY SENCE												
+												
+Loại áo (Type)	Số lượng (Count)	Tỷ lệ (%)	Màu phổ biến	Ghi chú kỹ thuật		Shirt						
+T-shirt / Shirt	~7000	90	Black (41%), White (23%), Bright(11%)	Dạng phổ biến nhất, bias mạnh về màu tối.								
+Other (<5%)	~3000	10	Red, Blue, Yellow, White, Black, Brown, Green, Orange, Pink, Purple, Gray, Beige, Cream, Slate, Silver, Bronze, Gold, Ivory, Charcoal, Burgundy, Maroon, Navy Blue, Olive Green, Teal, Plum, Aubergine, Wine Red, Pastel Pink, Baby Pink, Sky Blue, Mint Green, Lavender, Pale Yellow, Off-White, Cobalt Blue, Neon Pink, Lemon Yellow, Turquoise, Coral, Smoke Gray, Earth Brown, Clay Brown	Gom nhóm các loại vest, hoodie, jacket, sweater, dress...								
+												
+												
+												
+Loại quần (Type)	Số lượng (Count)	Tỷ lệ (%)	Màu phổ biến	Ghi chú kỹ thuật		"Pants		"						
+Pants / Jeans >50%	~5000	50	Black (61%), Blue (30%), Gray (4%)	Loại quần dài phổ biến, bias màu tối.								
+Other (50% - >~5%/ea type)	~5000	50	Red, Blue, Yellow, White, Black, Brown, Green, Orange, Pink, Purple, Gray, Beige, Cream, Slate, Silver, Bronze, Gold, Ivory, Charcoal, Burgundy, Maroon, Navy Blue, Olive Green, Teal, Plum, Aubergine, Wine Red, Pastel Pink, Baby Pink, Sky Blue, Mint Green, Lavender, Pale Yellow, Off-White, Cobalt Blue, Neon Pink, Lemon Yellow, Turquoise, Coral, Smoke Gray, Earth Brown, Clay Brown	Gom nhóm: cargo pants, shorts, khaki, dress pants, etc.								
+												
+												
+Loại mũ (Type)	Số lượng (Count)	Tỷ lệ (%) (trong nhóm Yes)	Màu phổ biến	Ghi chú kỹ thuật		Hat						
+Hard Hat / Helmet	1161	96	White (42%), Black (26%)...	Liên quan PPE, xuất hiện ở cảnh công trường.								
+Other (<5%)	60	4	Yellow, Blue, Brown	Gom nhóm baseball, cowboy, other casual hats.								
+												
+												
+Trạng thái	Số lượng (Count)	Tỷ lệ (%)	Màu phổ biến	Môi trường phổ biến	Ghi chú kỹ thuật	Mask						
+Yes	294	2	White, Black	Indoor (Coffee, Office)	Hiếm, chủ yếu trong nhà, dễ bị bias context.							
+No	6,315	98	—	Outdoor	Mặc định không có khẩu trang.							
+												
+												
+Trạng thái	Số lượng (Count)	Tỷ lệ (%)	Màu phổ biến	Ghi chú kỹ thuật		Gloves						
+Yes	113	1	Grey,Black									
+No	6,452	99	—									
+												
+												
+												
+Hoạt động (Action)	Số lượng (Count)	Tỷ lệ (%)	Môi trường phổ biến	Ghi chú kỹ thuật		"Pose		"						
+Standing	5121	51	All Cameras	Dáng chủ đạo, dễ detect.								
+Sitting	279	2	Indoor	Hành vi tĩnh, phù hợp human pose.								
+Laying	25	0,2	Outdoor	Hành vi khó nhận diện								
+Unknow	4070	40	Mixed	Gom nhóm: holding, riding, bending, playing...								
+												
+												
+Camera (View)	Số lượng (Count)	Tỷ lệ (%)	Môi trường	Ghi chú kỹ thuật		Camera View						
+CAM-1	598	19.89%	OUTDOOR									
+CAM-2	556	18.49%	OUTDOOR									
+CAM-3	494	16.43%	INDOOR									
+CAM-4	197	6.55%	INDOOR									
+CAM-5	168	5.59%	INDOOR									
+CAM-6	335	11.14%	INDOOR									
+CAM-7	12	0.40%	INDOOR									
+CAM-8	41	1.36%	INDOOR									
+CAM-9	127	4.22%	INDOOR									
+CAM-10	96	3.19%	INDOOR									
+CAM-11	67	2.23%	INDOOR									
+CAM-12	149	4.96%	INDOOR									
+CAM-13	23	0.76%	INDOOR									
+CAM-19	41	1.36%	INDOOR									
+CAM-23	103	3.43%	INDOOR									
+												
+												
+												
+Nhóm	Số loại chính	Tổng mẫu	Tỷ lệ nhóm phụ (<5%)	Bias chính		Overral						
+Shirt	14	10,726	5.80%	Màu tối, T-shirt.								
+Pants	13	10,726	6.10%	Màu đen/xanh, quần dài.								
+Hat	7	1161	31.60%	PPE (helmet, hard hat).								
+Mask	1	294	1.80%	Indoor bias.								
+Gloves	1	113	3.10%	PPE.								
+Activity	3	10,726	19.50%	Standing/Walking bias.								
+Camera	15	3,007	32.20%	Outdoor (CAM-A).								
+

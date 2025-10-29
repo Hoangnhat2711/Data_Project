@@ -1,0 +1,664 @@
+Đây là 1 dự án phân tích dữ liệu chia thành 2 bộ
+-Dehues3K: /Users/tranhoangnhat/Desktop/untitled folder/Dehues3k
+-Dehúe5K: /Users/tranhoangnhat/Desktop/untitled folder/Dehues5K 
+Nhưng có 1 đặc điểm là Dehues 3k thì chung 1 bộ nên dễ xử lý còn 5K thì chia thành 2 bộ Train và test
+
+Ở đây tôi sẽ nhờ bạn code thôi không chạy vì tôi đã up Data lên Drive để chạy với Google Colab cho nhanh
+🌳 DIRECTORY TREE VIEWER
+================================================================================
+📍 Sử dụng đường dẫn mặc định
+📁 Đường dẫn: /content/drive/MyDrive/Deheus-Data/Dehues5K
+
+================================================================================
+🌳 CÂY THƯ MỤC
+================================================================================
+
+📁 Dehues5K/
+└── 📁 Dehues5K (1 items)
+       📍 /content/drive/MyDrive/Deheus-Data/Dehues5K
+    └── 📁 Dehues (4 items)
+           📍 /content/drive/MyDrive/Deheus-Data/Dehues5K/Dehues
+        ├── 📁 test (1727 items)
+        │      📍 /content/drive/MyDrive/Deheus-Data/Dehues5K/Dehues/test
+        │   ├── ⚠️  [1727 items - chỉ hiển thị 100 đầu tiên]
+        │   ├── 🖼️ testD01_20250813181105_000.jpg (1.49 MB)
+        │   ├── 🖼️ testD01_20250813181105_001.jpg (1.49 MB)
+        │   ├── 🖼️ testD01_20250813181105_002.jpg (1.49 MB)
+        │   ├── 🖼️ testD01_20250813181105_003.jpg (1.49 MB)
+        │   ├── 🖼️ testD01_20250813181105_004.jpg (1.49 MB)
+        │   ├── 🖼️ testD01_20250813181105_005.jpg (1.49 MB)
+        │   ├── 🖼️ testD01_20250813181105_006.jpg (1.49 MB)
+        │   ├── 🖼️ testD01_20250813181105_007.jpg (1.48 MB)
+        │   ├── 🖼️ testD01_20250813181105_008.jpg (1.48 MB)
+        │   ├── 🖼️ testD01_20250813181105_009.jpg (1.48 MB)
+        │   ├── 🖼️ testD01_20250813181105_010.jpg (1.49 MB)
+        │   ├── 🖼️ testD01_20250813181105_011.jpg (1.49 MB)
+        │   ├── 🖼️ testD01_20250813181105_012.jpg (1.49 MB)
+        │   ├── 🖼️ testD01_20250813181105_013.jpg (1.48 MB)
+        │   ├── 🖼️ testD01_20250813181105_014.jpg (1.49 MB)
+        │   ├── 🖼️ testD01_20250813181105_015.jpg (1.49 MB)
+        │   ├── 🖼️ testD01_20250813181105_016.jpg (1.48 MB)
+        │   ├── 🖼️ testD01_20250813181105_017.jpg (1.48 MB)
+        │   ├── 🖼️ testD01_20250813181105_018.jpg (1.47 MB)
+        │   ├── 🖼️ testD01_20250813181105_019.jpg (1.44 MB)
+        │   ├── 🖼️ testD01_20250813181105_020.jpg (1.43 MB)
+        │   ├── 🖼️ testD01_20250813181105_021.jpg (1.43 MB)
+        │   ├── 🖼️ testD01_20250813181105_022.jpg (1.43 MB)
+        │   ├── 🖼️ testD01_20250813181105_023.jpg (1.38 MB)
+        │   ├── 🖼️ testD01_20250813181105_024.jpg (1.36 MB)
+        │   ├── 🖼️ testD01_20250813181105_025.jpg (1.34 MB)
+        │   ├── 🖼️ testD01_20250813181105_026.jpg (1.33 MB)
+        │   ├── 🖼️ testD01_20250813181105_027.jpg (1.37 MB)
+        │   ├── 🖼️ testD01_20250813181105_028.jpg (1.37 MB)
+        │   ├── 🖼️ testD01_20250813181105_029.jpg (1.40 MB)
+        │   ├── 🖼️ testD01_20250813181105_030.jpg (1.37 MB)
+        │   ├── 🖼️ testD01_20250813181105_031.jpg (1.37 MB)
+        │   ├── 🖼️ testD01_20250813181105_032.jpg (1.40 MB)
+        │   ├── 🖼️ testD01_20250813181105_033.jpg (1.37 MB)
+        │   ├── 🖼️ testD01_20250813181105_034.jpg (1.37 MB)
+        │   ├── 🖼️ testD01_20250813181105_035.jpg (1.37 MB)
+        │   ├── 🖼️ testD01_20250813181105_036.jpg (1.37 MB)
+        │   ├── 🖼️ testD01_20250813181105_037.jpg (1.37 MB)
+        │   ├── 🖼️ testD01_20250813181105_038.jpg (1.37 MB)
+        │   ├── 🖼️ testD01_20250813181105_039.jpg (1.37 MB)
+        │   ├── 🖼️ testD01_20250813181105_040.jpg (1.35 MB)
+        │   ├── 🖼️ testD01_20250813181105_041.jpg (1.32 MB)
+        │   ├── 🖼️ testD01_20250813181105_042.jpg (1.33 MB)
+        │   ├── 🖼️ testD01_20250813181105_043.jpg (1.34 MB)
+        │   ├── 🖼️ testD01_20250813181105_044.jpg (1.34 MB)
+        │   ├── 🖼️ testD01_20250813181105_045.jpg (1.34 MB)
+        │   ├── 🖼️ testD01_20250813181105_046.jpg (1.34 MB)
+        │   ├── 🖼️ testD01_20250813181105_047.jpg (1.34 MB)
+        │   ├── 🖼️ testD01_20250813181105_048.jpg (1.34 MB)
+        │   ├── 🖼️ testD01_20250813181105_049.jpg (1.34 MB)
+        │   ├── 🖼️ testD01_20250813185931_000.jpg (1.32 MB)
+        │   ├── 🖼️ testD01_20250813185931_001.jpg (1.32 MB)
+        │   ├── 🖼️ testD01_20250813185931_002.jpg (1.32 MB)
+        │   ├── 🖼️ testD01_20250813185931_003.jpg (1.32 MB)
+        │   ├── 🖼️ testD01_20250813185931_004.jpg (1.32 MB)
+        │   ├── 🖼️ testD01_20250813185931_005.jpg (1.32 MB)
+        │   ├── 🖼️ testD01_20250813185931_006.jpg (1.32 MB)
+        │   ├── 🖼️ testD01_20250813185931_007.jpg (1.32 MB)
+        │   ├── 🖼️ testD01_20250813185931_008.jpg (1.32 MB)
+        │   ├── 🖼️ testD01_20250813185931_009.jpg (1.32 MB)
+        │   ├── 🖼️ testD01_20250813185931_010.jpg (1.32 MB)
+        │   ├── 🖼️ testD01_20250813185931_011.jpg (1.33 MB)
+        │   ├── 🖼️ testD01_20250813185931_012.jpg (1.33 MB)
+        │   ├── 🖼️ testD01_20250813185931_013.jpg (1.33 MB)
+        │   ├── 🖼️ testD01_20250813185931_014.jpg (1.33 MB)
+        │   ├── 🖼️ testD01_20250813185931_015.jpg (1.32 MB)
+        │   ├── 🖼️ testD01_20250813185931_016.jpg (1.32 MB)
+        │   ├── 🖼️ testD01_20250813185931_017.jpg (1.32 MB)
+        │   ├── 🖼️ testD01_20250813185931_018.jpg (1.32 MB)
+        │   ├── 🖼️ testD01_20250813185931_019.jpg (1.32 MB)
+        │   ├── 🖼️ testD01_20250813185931_020.jpg (1.32 MB)
+        │   ├── 🖼️ testD01_20250813185931_021.jpg (1.32 MB)
+        │   ├── 🖼️ testD01_20250813185931_022.jpg (1.32 MB)
+        │   ├── 🖼️ testD01_20250813185931_023.jpg (1.32 MB)
+        │   ├── 🖼️ testD01_20250813185931_024.jpg (1.32 MB)
+        │   ├── 🖼️ testD01_20250813185931_025.jpg (1.32 MB)
+        │   ├── 🖼️ testD01_20250813185931_026.jpg (1.32 MB)
+        │   ├── 🖼️ testD01_20250813185931_027.jpg (1.32 MB)
+        │   ├── 🖼️ testD01_20250813185931_028.jpg (1.32 MB)
+        │   ├── 🖼️ testD01_20250813185931_029.jpg (1.32 MB)
+        │   ├── 🖼️ testD01_20250813185931_030.jpg (1.32 MB)
+        │   ├── 🖼️ testD01_20250813185931_031.jpg (1.32 MB)
+        │   ├── 🖼️ testD01_20250813185931_032.jpg (1.32 MB)
+        │   ├── 🖼️ testD01_20250813185931_033.jpg (1.32 MB)
+        │   ├── 🖼️ testD01_20250813185931_034.jpg (1.32 MB)
+        │   ├── 🖼️ testD01_20250813185931_035.jpg (1.32 MB)
+        │   ├── 🖼️ testD01_20250813185931_036.jpg (1.32 MB)
+        │   ├── 🖼️ testD01_20250813185931_037.jpg (1.32 MB)
+        │   ├── 🖼️ testD01_20250813185931_038.jpg (1.32 MB)
+        │   ├── 🖼️ testD01_20250813185931_039.jpg (1.32 MB)
+        │   ├── 🖼️ testD01_20250813185931_040.jpg (1.33 MB)
+        │   ├── 🖼️ testD01_20250813185931_041.jpg (1.32 MB)
+        │   ├── 🖼️ testD01_20250813185931_042.jpg (1.32 MB)
+        │   ├── 🖼️ testD01_20250813185931_043.jpg (1.32 MB)
+        │   ├── 🖼️ testD01_20250813185931_044.jpg (1.32 MB)
+        │   ├── 🖼️ testD01_20250813185931_045.jpg (1.32 MB)
+        │   ├── 🖼️ testD01_20250813185931_046.jpg (1.32 MB)
+        │   ├── 🖼️ testD01_20250813185931_047.jpg (1.32 MB)
+        │   ├── 🖼️ testD01_20250813185931_048.jpg (1.33 MB)
+        │   └── 🖼️ testD01_20250813185931_049.jpg (1.33 MB)
+        ├── 📁 Test-yolo (4 items)
+        │      📍 /content/drive/MyDrive/Deheus-Data/Dehues5K/Dehues/Test-yolo
+        │   ├── 📁 obj_train_data (1727 items)
+        │   │      📍 /content/drive/MyDrive/Deheus-Data/Dehues5K/Dehues/Test-yolo/obj_train_data
+        │   │   ├── ⚠️  [1727 items - chỉ hiển thị 100 đầu tiên]
+        │   │   ├── 📄 testD01_20250813181105_000.txt (76.00 B)
+        │   │   ├── 📄 testD01_20250813181105_001.txt (114.00 B)
+        │   │   ├── 📄 testD01_20250813181105_002.txt (114.00 B)
+        │   │   ├── 📄 testD01_20250813181105_003.txt (114.00 B)
+        │   │   ├── 📄 testD01_20250813181105_004.txt (114.00 B)
+        │   │   ├── 📄 testD01_20250813181105_005.txt (114.00 B)
+        │   │   ├── 📄 testD01_20250813181105_006.txt (114.00 B)
+        │   │   ├── 📄 testD01_20250813181105_007.txt (114.00 B)
+        │   │   ├── 📄 testD01_20250813181105_008.txt (114.00 B)
+        │   │   ├── 📄 testD01_20250813181105_009.txt (114.00 B)
+        │   │   ├── 📄 testD01_20250813181105_010.txt (114.00 B)
+        │   │   ├── 📄 testD01_20250813181105_011.txt (114.00 B)
+        │   │   ├── 📄 testD01_20250813181105_012.txt (114.00 B)
+        │   │   ├── 📄 testD01_20250813181105_013.txt (114.00 B)
+        │   │   ├── 📄 testD01_20250813181105_014.txt (114.00 B)
+        │   │   ├── 📄 testD01_20250813181105_015.txt (114.00 B)
+        │   │   ├── 📄 testD01_20250813181105_016.txt (114.00 B)
+        │   │   ├── 📄 testD01_20250813181105_017.txt (114.00 B)
+        │   │   ├── 📄 testD01_20250813181105_018.txt (76.00 B)
+        │   │   ├── 📄 testD01_20250813181105_019.txt (76.00 B)
+        │   │   ├── 📄 testD01_20250813181105_020.txt (76.00 B)
+        │   │   ├── 📄 testD01_20250813181105_021.txt (152.00 B)
+        │   │   ├── 📄 testD01_20250813181105_022.txt (152.00 B)
+        │   │   ├── 📄 testD01_20250813181105_023.txt (152.00 B)
+        │   │   ├── 📄 testD01_20250813181105_024.txt (152.00 B)
+        │   │   ├── 📄 testD01_20250813181105_025.txt (114.00 B)
+        │   │   ├── 📄 testD01_20250813181105_026.txt (152.00 B)
+        │   │   ├── 📄 testD01_20250813181105_027.txt (38.00 B)
+        │   │   ├── 📄 testD01_20250813181105_028.txt (38.00 B)
+        │   │   ├── 📄 testD01_20250813181105_029.txt (76.00 B)
+        │   │   ├── 📄 testD01_20250813181105_030.txt (76.00 B)
+        │   │   ├── 📄 testD01_20250813181105_031.txt (38.00 B)
+        │   │   ├── 📄 testD01_20250813181105_032.txt (76.00 B)
+        │   │   ├── 📄 testD01_20250813181105_033.txt (76.00 B)
+        │   │   ├── 📄 testD01_20250813181105_034.txt (76.00 B)
+        │   │   ├── 📄 testD01_20250813181105_035.txt (76.00 B)
+        │   │   ├── 📄 testD01_20250813181105_036.txt (76.00 B)
+        │   │   ├── 📄 testD01_20250813181105_037.txt (114.00 B)
+        │   │   ├── 📄 testD01_20250813181105_038.txt (114.00 B)
+        │   │   ├── 📄 testD01_20250813181105_039.txt (114.00 B)
+        │   │   ├── 📄 testD01_20250813181105_040.txt (152.00 B)
+        │   │   ├── 📄 testD01_20250813181105_041.txt (76.00 B)
+        │   │   ├── 📄 testD01_20250813181105_042.txt (76.00 B)
+        │   │   ├── 📄 testD01_20250813181105_043.txt (76.00 B)
+        │   │   ├── 📄 testD01_20250813181105_044.txt (38.00 B)
+        │   │   ├── 📄 testD01_20250813181105_045.txt (38.00 B)
+        │   │   ├── 📄 testD01_20250813181105_046.txt (76.00 B)
+        │   │   ├── 📄 testD01_20250813181105_047.txt (114.00 B)
+        │   │   ├── 📄 testD01_20250813181105_048.txt (114.00 B)
+        │   │   ├── 📄 testD01_20250813181105_049.txt (38.00 B)
+        │   │   ├── 📄 testD01_20250813185931_000.txt (114.00 B)
+        │   │   ├── 📄 testD01_20250813185931_001.txt (114.00 B)
+        │   │   ├── 📄 testD01_20250813185931_002.txt (76.00 B)
+        │   │   ├── 📄 testD01_20250813185931_003.txt (76.00 B)
+        │   │   ├── 📄 testD01_20250813185931_004.txt (76.00 B)
+        │   │   ├── 📄 testD01_20250813185931_005.txt (38.00 B)
+        │   │   ├── 📄 testD01_20250813185931_006.txt (38.00 B)
+        │   │   ├── 📄 testD01_20250813185931_007.txt (38.00 B)
+        │   │   ├── 📄 testD01_20250813185931_008.txt (38.00 B)
+        │   │   ├── 📄 testD01_20250813185931_009.txt (38.00 B)
+        │   │   ├── 📄 testD01_20250813185931_010.txt (76.00 B)
+        │   │   ├── 📄 testD01_20250813185931_011.txt (190.00 B)
+        │   │   ├── 📄 testD01_20250813185931_012.txt (190.00 B)
+        │   │   ├── 📄 testD01_20250813185931_013.txt (190.00 B)
+        │   │   ├── 📄 testD01_20250813185931_014.txt (114.00 B)
+        │   │   ├── 📄 testD01_20250813185931_015.txt (114.00 B)
+        │   │   ├── 📄 testD01_20250813185931_016.txt (114.00 B)
+        │   │   ├── 📄 testD01_20250813185931_017.txt (114.00 B)
+        │   │   ├── 📄 testD01_20250813185931_018.txt (114.00 B)
+        │   │   ├── 📄 testD01_20250813185931_019.txt (152.00 B)
+        │   │   ├── 📄 testD01_20250813185931_020.txt (152.00 B)
+        │   │   ├── 📄 testD01_20250813185931_021.txt (152.00 B)
+        │   │   ├── 📄 testD01_20250813185931_022.txt (152.00 B)
+        │   │   ├── 📄 testD01_20250813185931_023.txt (114.00 B)
+        │   │   ├── 📄 testD01_20250813185931_024.txt (114.00 B)
+        │   │   ├── 📄 testD01_20250813185931_025.txt (114.00 B)
+        │   │   ├── 📄 testD01_20250813185931_026.txt (114.00 B)
+        │   │   ├── 📄 testD01_20250813185931_027.txt (152.00 B)
+        │   │   ├── 📄 testD01_20250813185931_028.txt (152.00 B)
+        │   │   ├── 📄 testD01_20250813185931_029.txt (152.00 B)
+        │   │   ├── 📄 testD01_20250813185931_030.txt (152.00 B)
+        │   │   ├── 📄 testD01_20250813185931_031.txt (114.00 B)
+        │   │   ├── 📄 testD01_20250813185931_032.txt (114.00 B)
+        │   │   ├── 📄 testD01_20250813185931_033.txt (114.00 B)
+        │   │   ├── 📄 testD01_20250813185931_034.txt (114.00 B)
+        │   │   ├── 📄 testD01_20250813185931_035.txt (76.00 B)
+        │   │   ├── 📄 testD01_20250813185931_036.txt (76.00 B)
+        │   │   ├── 📄 testD01_20250813185931_037.txt (76.00 B)
+        │   │   ├── 📄 testD01_20250813185931_038.txt (76.00 B)
+        │   │   ├── 📄 testD01_20250813185931_039.txt (76.00 B)
+        │   │   ├── 📄 testD01_20250813185931_040.txt (76.00 B)
+        │   │   ├── 📄 testD01_20250813185931_041.txt (76.00 B)
+        │   │   ├── 📄 testD01_20250813185931_042.txt (76.00 B)
+        │   │   ├── 📄 testD01_20250813185931_043.txt (76.00 B)
+        │   │   ├── 📄 testD01_20250813185931_044.txt (114.00 B)
+        │   │   ├── 📄 testD01_20250813185931_045.txt (114.00 B)
+        │   │   ├── 📄 testD01_20250813185931_046.txt (114.00 B)
+        │   │   ├── 📄 testD01_20250813185931_047.txt (114.00 B)
+        │   │   ├── 📄 testD01_20250813185931_048.txt (114.00 B)
+        │   │   └── 📄 testD01_20250813185931_049.txt (114.00 B)
+        │   ├── 📄 obj.data (75.00 B)
+        │   ├── 📄 obj.names (16.00 B)
+        │   └── 📄 train.txt (86.01 KB)
+        ├── 📁 train (4000 items)
+        │      📍 /content/drive/MyDrive/Deheus-Data/Dehues5K/Dehues/train
+        │   ├── ⚠️  [4000 items - chỉ hiển thị 100 đầu tiên]
+        │   ├── 🖼️ train_D01_20250806125835_000043.jpg (1.50 MB)
+        │   ├── 🖼️ train_D01_20250806125835_000096.jpg (1.53 MB)
+        │   ├── 🖼️ train_D01_20250806125835_000218.jpg (1.50 MB)
+        │   ├── 🖼️ train_D01_20250806125835_000403.jpg (1.51 MB)
+        │   ├── 🖼️ train_D01_20250806125835_000433.jpg (1.54 MB)
+        │   ├── 🖼️ train_D01_20250806125835_000467.jpg (1.50 MB)
+        │   ├── 🖼️ train_D01_20250806125835_000506.jpg (1.53 MB)
+        │   ├── 🖼️ train_D01_20250806125835_000515.jpg (1.53 MB)
+        │   ├── 🖼️ train_D01_20250806125835_000533.jpg (1.52 MB)
+        │   ├── 🖼️ train_D01_20250806125835_000692.jpg (1.51 MB)
+        │   ├── 🖼️ train_D01_20250806125835_000875.jpg (1.51 MB)
+        │   ├── 🖼️ train_D01_20250806125835_001017.jpg (1.52 MB)
+        │   ├── 🖼️ train_D01_20250806125835_001252.jpg (1.52 MB)
+        │   ├── 🖼️ train_D01_20250806125835_001296.jpg (1.52 MB)
+        │   ├── 🖼️ train_D01_20250806125835_001347.jpg (1.53 MB)
+        │   ├── 🖼️ train_D01_20250806134823_000129.jpg (1.53 MB)
+        │   ├── 🖼️ train_D01_20250806134823_000302.jpg (1.51 MB)
+        │   ├── 🖼️ train_D01_20250806134823_000328.jpg (1.50 MB)
+        │   ├── 🖼️ train_D01_20250806134823_000330.jpg (1.50 MB)
+        │   ├── 🖼️ train_D01_20250806134823_000438.jpg (1.49 MB)
+        │   ├── 🖼️ train_D01_20250806134823_000663.jpg (1.52 MB)
+        │   ├── 🖼️ train_D01_20250806134823_000675.jpg (1.47 MB)
+        │   ├── 🖼️ train_D01_20250806134823_000678.jpg (1.48 MB)
+        │   ├── 🖼️ train_D01_20250806134823_000680.jpg (1.48 MB)
+        │   ├── 🖼️ train_D01_20250806134823_000723.jpg (1.52 MB)
+        │   ├── 🖼️ train_D01_20250806134823_000770.jpg (1.45 MB)
+        │   ├── 🖼️ train_D01_20250806134823_000816.jpg (1.50 MB)
+        │   ├── 🖼️ train_D01_20250806134823_000833.jpg (1.50 MB)
+        │   ├── 🖼️ train_D01_20250806134823_000901.jpg (1.52 MB)
+        │   ├── 🖼️ train_D01_20250806134823_000970.jpg (1.51 MB)
+        │   ├── 🖼️ train_D01_20250806134823_001007.jpg (1.49 MB)
+        │   ├── 🖼️ train_D01_20250806134823_001010.jpg (1.47 MB)
+        │   ├── 🖼️ train_D01_20250806134823_001070.jpg (1.38 MB)
+        │   ├── 🖼️ train_D01_20250806134823_001270.jpg (1.41 MB)
+        │   ├── 🖼️ train_D01_20250806134823_001301.jpg (1.41 MB)
+        │   ├── 🖼️ train_D01_20250806143807_000083.jpg (1.47 MB)
+        │   ├── 🖼️ train_D01_20250806143807_000130.jpg (1.50 MB)
+        │   ├── 🖼️ train_D01_20250806143807_000166.jpg (1.53 MB)
+        │   ├── 🖼️ train_D01_20250806143807_000172.jpg (1.49 MB)
+        │   ├── 🖼️ train_D01_20250806143807_000179.jpg (1.47 MB)
+        │   ├── 🖼️ train_D01_20250806143807_000245.jpg (1.52 MB)
+        │   ├── 🖼️ train_D01_20250806143807_000360.jpg (1.50 MB)
+        │   ├── 🖼️ train_D01_20250806143807_000630.jpg (1.49 MB)
+        │   ├── 🖼️ train_D01_20250806143807_000709.jpg (1.47 MB)
+        │   ├── 🖼️ train_D01_20250806143807_000978.jpg (1.48 MB)
+        │   ├── 🖼️ train_D01_20250806143807_000985.jpg (1.48 MB)
+        │   ├── 🖼️ train_D01_20250806152737_000382.jpg (1.46 MB)
+        │   ├── 🖼️ train_D01_20250806152737_000402.jpg (1.46 MB)
+        │   ├── 🖼️ train_D01_20250806152737_000430.jpg (1.48 MB)
+        │   ├── 🖼️ train_D01_20250806152737_000579.jpg (1.45 MB)
+        │   ├── 🖼️ train_D01_20250806152737_000640.jpg (1.45 MB)
+        │   ├── 🖼️ train_D01_20250806152737_000979.jpg (1.47 MB)
+        │   ├── 🖼️ train_D01_20250806152737_001047.jpg (1.45 MB)
+        │   ├── 🖼️ train_D01_20250806152737_001390.jpg (1.44 MB)
+        │   ├── 🖼️ train_D01_20250806161733_000074.jpg (1.46 MB)
+        │   ├── 🖼️ train_D01_20250806161733_000294.jpg (1.49 MB)
+        │   ├── 🖼️ train_D01_20250806161733_000597.jpg (1.46 MB)
+        │   ├── 🖼️ train_D01_20250806161733_000604.jpg (1.45 MB)
+        │   ├── 🖼️ train_D01_20250806161733_000871.jpg (1.41 MB)
+        │   ├── 🖼️ train_D01_20250806161733_000890.jpg (1.43 MB)
+        │   ├── 🖼️ train_D01_20250806161733_000892.jpg (1.41 MB)
+        │   ├── 🖼️ train_D01_20250806161733_001129.jpg (1.42 MB)
+        │   ├── 🖼️ train_D01_20250806161733_001145.jpg (1.42 MB)
+        │   ├── 🖼️ train_D01_20250806161733_001152.jpg (1.42 MB)
+        │   ├── 🖼️ train_D01_20250806161733_001222.jpg (1.43 MB)
+        │   ├── 🖼️ train_D01_20250806170605_000176.jpg (1.52 MB)
+        │   ├── 🖼️ train_D01_20250806170605_000273.jpg (1.51 MB)
+        │   ├── 🖼️ train_D01_20250806170605_000360.jpg (1.49 MB)
+        │   ├── 🖼️ train_D01_20250806170605_000377.jpg (1.51 MB)
+        │   ├── 🖼️ train_D01_20250806170605_000421.jpg (1.51 MB)
+        │   ├── 🖼️ train_D01_20250806170605_000429.jpg (1.51 MB)
+        │   ├── 🖼️ train_D01_20250806170605_000457.jpg (1.50 MB)
+        │   ├── 🖼️ train_D01_20250806170605_000500.jpg (1.50 MB)
+        │   ├── 🖼️ train_D01_20250806170605_000553.jpg (1.52 MB)
+        │   ├── 🖼️ train_D01_20250806170605_000557.jpg (1.51 MB)
+        │   ├── 🖼️ train_D01_20250806170605_000778.jpg (1.51 MB)
+        │   ├── 🖼️ train_D01_20250806170605_000780.jpg (1.51 MB)
+        │   ├── 🖼️ train_D01_20250806170605_000970.jpg (1.51 MB)
+        │   ├── 🖼️ train_D01_20250806175613_000177.jpg (1.51 MB)
+        │   ├── 🖼️ train_D01_20250806175613_000238.jpg (1.48 MB)
+        │   ├── 🖼️ train_D01_20250806175613_000284.jpg (1.51 MB)
+        │   ├── 🖼️ train_D01_20250806175613_000291.jpg (1.51 MB)
+        │   ├── 🖼️ train_D01_20250806175613_000311.jpg (1.49 MB)
+        │   ├── 🖼️ train_D01_20250806175613_000441.jpg (1.50 MB)
+        │   ├── 🖼️ train_D01_20250806175613_000455.jpg (1.48 MB)
+        │   ├── 🖼️ train_D01_20250806175613_000717.jpg (1.49 MB)
+        │   ├── 🖼️ train_D01_20250806175613_000720.jpg (1.50 MB)
+        │   ├── 🖼️ train_D01_20250806175613_000902.jpg (1.50 MB)
+        │   ├── 🖼️ train_D01_20250806175613_001167.jpg (1.50 MB)
+        │   ├── 🖼️ train_D01_20250806175613_001287.jpg (1.50 MB)
+        │   ├── 🖼️ train_D01_20250806175613_001352.jpg (1.50 MB)
+        │   ├── 🖼️ train_D01_20250806175613_001402.jpg (1.50 MB)
+        │   ├── 🖼️ train_D01_20250806184440_000314.jpg (1.47 MB)
+        │   ├── 🖼️ train_D01_20250806184440_000373.jpg (1.50 MB)
+        │   ├── 🖼️ train_D01_20250806184440_000531.jpg (1.50 MB)
+        │   ├── 🖼️ train_D01_20250806184440_000812.jpg (1.50 MB)
+        │   ├── 🖼️ train_D01_20250806184440_000902.jpg (1.50 MB)
+        │   ├── 🖼️ train_D01_20250806193506_000756.jpg (975.30 KB)
+        │   ├── 🖼️ train_D01_20250806193506_001081.jpg (990.05 KB)
+        │   └── 🖼️ train_D01_20250806193506_001515.jpg (992.60 KB)
+        └── 📁 Train-yolo (4 items)
+               📍 /content/drive/MyDrive/Deheus-Data/Dehues5K/Dehues/Train-yolo
+            ├── 📁 obj_train_data (4000 items)
+            │      📍 /content/drive/MyDrive/Deheus-Data/Dehues5K/Dehues/Train-yolo/obj_train_data
+            │   ├── ⚠️  [4000 items - chỉ hiển thị 100 đầu tiên]
+            │   ├── 📄 train_D01_20250806125835_000043.txt (228.00 B)
+            │   ├── 📄 train_D01_20250806125835_000096.txt (304.00 B)
+            │   ├── 📄 train_D01_20250806125835_000218.txt (228.00 B)
+            │   ├── 📄 train_D01_20250806125835_000403.txt (342.00 B)
+            │   ├── 📄 train_D01_20250806125835_000433.txt (342.00 B)
+            │   ├── 📄 train_D01_20250806125835_000467.txt (190.00 B)
+            │   ├── 📄 train_D01_20250806125835_000506.txt (304.00 B)
+            │   ├── 📄 train_D01_20250806125835_000515.txt (304.00 B)
+            │   ├── 📄 train_D01_20250806125835_000533.txt (228.00 B)
+            │   ├── 📄 train_D01_20250806125835_000692.txt (304.00 B)
+            │   ├── 📄 train_D01_20250806125835_000875.txt (228.00 B)
+            │   ├── 📄 train_D01_20250806125835_001017.txt (266.00 B)
+            │   ├── 📄 train_D01_20250806125835_001252.txt (266.00 B)
+            │   ├── 📄 train_D01_20250806125835_001296.txt (228.00 B)
+            │   ├── 📄 train_D01_20250806125835_001347.txt (304.00 B)
+            │   ├── 📄 train_D01_20250806134823_000129.txt (114.00 B)
+            │   ├── 📄 train_D01_20250806134823_000302.txt (114.00 B)
+            │   ├── 📄 train_D01_20250806134823_000328.txt (228.00 B)
+            │   ├── 📄 train_D01_20250806134823_000330.txt (228.00 B)
+            │   ├── 📄 train_D01_20250806134823_000438.txt (228.00 B)
+            │   ├── 📄 train_D01_20250806134823_000663.txt (342.00 B)
+            │   ├── 📄 train_D01_20250806134823_000675.txt (228.00 B)
+            │   ├── 📄 train_D01_20250806134823_000678.txt (342.00 B)
+            │   ├── 📄 train_D01_20250806134823_000680.txt (342.00 B)
+            │   ├── 📄 train_D01_20250806134823_000723.txt (342.00 B)
+            │   ├── 📄 train_D01_20250806134823_000770.txt (456.00 B)
+            │   ├── 📄 train_D01_20250806134823_000816.txt (342.00 B)
+            │   ├── 📄 train_D01_20250806134823_000833.txt (342.00 B)
+            │   ├── 📄 train_D01_20250806134823_000901.txt (228.00 B)
+            │   ├── 📄 train_D01_20250806134823_000970.txt (228.00 B)
+            │   ├── 📄 train_D01_20250806134823_001007.txt (190.00 B)
+            │   ├── 📄 train_D01_20250806134823_001010.txt (190.00 B)
+            │   ├── 📄 train_D01_20250806134823_001070.txt (228.00 B)
+            │   ├── 📄 train_D01_20250806134823_001270.txt (190.00 B)
+            │   ├── 📄 train_D01_20250806134823_001301.txt (266.00 B)
+            │   ├── 📄 train_D01_20250806143807_000083.txt (190.00 B)
+            │   ├── 📄 train_D01_20250806143807_000130.txt (228.00 B)
+            │   ├── 📄 train_D01_20250806143807_000166.txt (190.00 B)
+            │   ├── 📄 train_D01_20250806143807_000172.txt (190.00 B)
+            │   ├── 📄 train_D01_20250806143807_000179.txt (190.00 B)
+            │   ├── 📄 train_D01_20250806143807_000245.txt (266.00 B)
+            │   ├── 📄 train_D01_20250806143807_000360.txt (304.00 B)
+            │   ├── 📄 train_D01_20250806143807_000630.txt (266.00 B)
+            │   ├── 📄 train_D01_20250806143807_000709.txt (266.00 B)
+            │   ├── 📄 train_D01_20250806143807_000978.txt (152.00 B)
+            │   ├── 📄 train_D01_20250806143807_000985.txt (266.00 B)
+            │   ├── 📄 train_D01_20250806152737_000382.txt (266.00 B)
+            │   ├── 📄 train_D01_20250806152737_000402.txt (190.00 B)
+            │   ├── 📄 train_D01_20250806152737_000430.txt (190.00 B)
+            │   ├── 📄 train_D01_20250806152737_000579.txt (76.00 B)
+            │   ├── 📄 train_D01_20250806152737_000640.txt (38.00 B)
+            │   ├── 📄 train_D01_20250806152737_000979.txt (266.00 B)
+            │   ├── 📄 train_D01_20250806152737_001047.txt (228.00 B)
+            │   ├── 📄 train_D01_20250806152737_001390.txt (190.00 B)
+            │   ├── 📄 train_D01_20250806161733_000074.txt (304.00 B)
+            │   ├── 📄 train_D01_20250806161733_000294.txt (228.00 B)
+            │   ├── 📄 train_D01_20250806161733_000597.txt (304.00 B)
+            │   ├── 📄 train_D01_20250806161733_000604.txt (342.00 B)
+            │   ├── 📄 train_D01_20250806161733_000871.txt (228.00 B)
+            │   ├── 📄 train_D01_20250806161733_000890.txt (190.00 B)
+            │   ├── 📄 train_D01_20250806161733_000892.txt (190.00 B)
+            │   ├── 📄 train_D01_20250806161733_001129.txt (152.00 B)
+            │   ├── 📄 train_D01_20250806161733_001145.txt (152.00 B)
+            │   ├── 📄 train_D01_20250806161733_001152.txt (152.00 B)
+            │   ├── 📄 train_D01_20250806161733_001222.txt (190.00 B)
+            │   ├── 📄 train_D01_20250806170605_000176.txt (266.00 B)
+            │   ├── 📄 train_D01_20250806170605_000273.txt (152.00 B)
+            │   ├── 📄 train_D01_20250806170605_000360.txt (114.00 B)
+            │   ├── 📄 train_D01_20250806170605_000377.txt (114.00 B)
+            │   ├── 📄 train_D01_20250806170605_000421.txt (152.00 B)
+            │   ├── 📄 train_D01_20250806170605_000429.txt (152.00 B)
+            │   ├── 📄 train_D01_20250806170605_000457.txt (114.00 B)
+            │   ├── 📄 train_D01_20250806170605_000500.txt (114.00 B)
+            │   ├── 📄 train_D01_20250806170605_000553.txt (152.00 B)
+            │   ├── 📄 train_D01_20250806170605_000557.txt (114.00 B)
+            │   ├── 📄 train_D01_20250806170605_000778.txt (190.00 B)
+            │   ├── 📄 train_D01_20250806170605_000780.txt (190.00 B)
+            │   ├── 📄 train_D01_20250806170605_000970.txt (152.00 B)
+            │   ├── 📄 train_D01_20250806175613_000177.txt (114.00 B)
+            │   ├── 📄 train_D01_20250806175613_000238.txt (266.00 B)
+            │   ├── 📄 train_D01_20250806175613_000284.txt (266.00 B)
+            │   ├── 📄 train_D01_20250806175613_000291.txt (190.00 B)
+            │   ├── 📄 train_D01_20250806175613_000311.txt (190.00 B)
+            │   ├── 📄 train_D01_20250806175613_000441.txt (266.00 B)
+            │   ├── 📄 train_D01_20250806175613_000455.txt (228.00 B)
+            │   ├── 📄 train_D01_20250806175613_000717.txt (152.00 B)
+            │   ├── 📄 train_D01_20250806175613_000720.txt (152.00 B)
+            │   ├── 📄 train_D01_20250806175613_000902.txt (190.00 B)
+            │   ├── 📄 train_D01_20250806175613_001167.txt (190.00 B)
+            │   ├── 📄 train_D01_20250806175613_001287.txt (304.00 B)
+            │   ├── 📄 train_D01_20250806175613_001352.txt (266.00 B)
+            │   ├── 📄 train_D01_20250806175613_001402.txt (228.00 B)
+            │   ├── 📄 train_D01_20250806184440_000314.txt (266.00 B)
+            │   ├── 📄 train_D01_20250806184440_000373.txt (304.00 B)
+            │   ├── 📄 train_D01_20250806184440_000531.txt (304.00 B)
+            │   ├── 📄 train_D01_20250806184440_000812.txt (228.00 B)
+            │   ├── 📄 train_D01_20250806184440_000902.txt (304.00 B)
+            │   ├── 📄 train_D01_20250806193506_000756.txt (76.00 B)
+            │   ├── 📄 train_D01_20250806193506_001081.txt (114.00 B)
+            │   └── 📄 train_D01_20250806193506_001515.txt (190.00 B)
+            ├── 📄 obj.data (75.00 B)
+            ├── 📄 obj.names (16.00 B)
+            └── 📄 train.txt (218.75 KB)
+
+================================================================================
+📊 THỐNG KÊ
+================================================================================
+📁 Tổng số thư mục: 7
+📄 Tổng số files: 11460
+💾 Tổng kích thước: 7.45 GB
+================================================================================
+
+
+
+data/obj_train_data/train_D01_20250806125835_000043.jpg
+data/obj_train_data/train_D01_20250806125835_000096.jpg
+data/obj_train_data/train_D01_20250806125835_000218.jpg
+data/obj_train_data/train_D01_20250806125835_000403.jpg
+data/obj_train_data/train_D01_20250806125835_000433.jpg
+Đây là demo nội dung trong file train.txt thì cái đường dẫn đó là trên server nhưng tôi tải về up lên Drive rồi nên bạn chỉ xem cái tên thôi nhé lát nữa bạn sẽ xử lý từng ảnh theo thứ tự trong file này nhé tương tự test cũng vậy
+Xử lý ảnh nào thì ghi số thứ tự của ảnh đó tương ứng số thự tự của dòng 
+================================================================================
+🔍 COUNTING LABELS IN TRAIN AND TEST DATASETS
+================================================================================
+
+📍 Base folder: /content/drive/MyDrive/Deheus-Data/Dehues5K/Dehues
+📁 Train annotations: /content/drive/MyDrive/Deheus-Data/Dehues5K/Dehues/Train-yolo/obj_train_data
+📁 Test annotations: /content/drive/MyDrive/Deheus-Data/Dehues5K/Dehues/Test-yolo/obj_train_data
+
+📊 TRAIN DATASET
+--------------------------------------------------------------------------------
+📖 Scanning folder: /content/drive/MyDrive/Deheus-Data/Dehues5K/Dehues/Train-yolo/obj_train_data
+📋 Found 4000 annotation files
+✅ Total annotation files: 4000
+⚠️  Empty files (no labels): 129
+✅ Files with annotations: 3871
+✅ Total labels: 14227
+📈 Average labels per image: 3.56
+📊 Min labels per image: 0
+📊 Max labels per image: 16
+
+🏷️  Label distribution by class_id:
+   --------------------------------------------------
+   Class 0 (NGƯỜI   ):  13069 labels (91.86%)
+   Class 1 (CLASS_1 ):   1158 labels ( 8.14%)
+   --------------------------------------------------
+
+📊 TEST DATASET
+--------------------------------------------------------------------------------
+📖 Scanning folder: /content/drive/MyDrive/Deheus-Data/Dehues5K/Dehues/Test-yolo/obj_train_data
+📋 Found 1727 annotation files
+✅ Total annotation files: 1727
+⚠️  Empty files (no labels): 356
+✅ Files with annotations: 1371
+✅ Total labels: 3573
+📈 Average labels per image: 2.07
+📊 Min labels per image: 0
+📊 Max labels per image: 6
+
+🏷️  Label distribution by class_id:
+   --------------------------------------------------
+   Class 0 (NGƯỜI   ):   3149 labels (88.13%)
+   Class 1 (CLASS_1 ):    424 labels (11.87%)
+   --------------------------------------------------
+
+================================================================================
+📊 SUMMARY
+================================================================================
+Dataset              │ Files  │ Labels  │ Avg Labels/Image │ Class 0 │ Class 1
+--------------------------------------------------------------------------------
+Train                │   4000 │   14227 │           3.56 │   13069 │    1158
+Test                 │   1727 │    3573 │           2.07 │    3149 │     424
+--------------------------------------------------------------------------------
+TOTAL                │   5727 │   17800 │           3.11 │   16218 │    1582
+
+📊 CHI TIẾT PHÂN BỐ CLASS:
+   Class 0 (NGƯỜI): 16,218 labels (91.1%)
+   Class 1 (KHÁC):  1,582 labels (8.9%)
+================================================================================
+
+📄 Sample annotation files:
+--------------------------------------------------------------------------------
+Train samples:
+  train_D10_20250813081524_000791.txt: 1 total labels (Class 0: 1, Class 1: 0)
+    First annotation: 0 0.048378 0.469299 0.018371 0.076322
+  train_D10_20250813081524_001043.txt: 5 total labels (Class 0: 5, Class 1: 0)
+    First annotation: 0 0.036557 0.465372 0.016239 0.085638
+  train_D10_20250813081524_001201.txt: 5 total labels (Class 0: 5, Class 1: 0)
+    First annotation: 0 0.106116 0.420033 0.028616 0.119934
+
+Test samples:
+  testD04_20250813223308_027.txt: 2 total labels (Class 0: 1, Class 1: 1)
+    First annotation: 0 0.277420 0.084638 0.011760 0.027697
+  testD04_20250813223308_028.txt: 0 total labels (Class 0: 0, Class 1: 0)
+  testD04_20250813223308_029.txt: 2 total labels (Class 0: 1, Class 1: 1)
+    First annotation: 0 0.246207 0.066250 0.009148 0.021184
+
+================================================================================
+✅ HOÀN THÀNH ĐẾM LABELS!
+================================================================================
+
+
+
+Dưới đây là thư mục chưa các part tôi chạy file Dehues5K/analyze_persons_train.py trên Google Colab vì tôi chạy nhiều tài khoản để đa luồng tối ưu thời gian. Tôi đã tải về máy và tạo thư mục tên ImageCaptioning_each_part_Train và đưa vào
+Dehues5K/ImageCaptioning_each_part_Train
+Dehues5K/ImageCaptioning_each_part_Train/train_1-2000.csv
+Dehues5K/ImageCaptioning_each_part_Train/train_2001-2613.csv
+Dehues5K/ImageCaptioning_each_part_Train/train_2614-2693.csv
+Dehues5K/ImageCaptioning_each_part_Train/train_2694-3004.csv
+Dehues5K/ImageCaptioning_each_part_Train/train_3005-3444.csv
+Dehues5K/ImageCaptioning_each_part_Train/train_3445-4000.csv
+
+
+Tôi đã Merge các file csv đó lại thành Dehues5K/Train_ImageCaptioning.csv
+📊 Phát hiện quan trọng
+✅ Xác nhận
+Có trong file: 3,979 ảnh (99.48%)
+Thiếu: 21 ảnh (0.52%)
+Line 369, 420, 439, 443, 446, 474, 662, 1155, 1194, 1213, 
+1216, 1219, 1220, 2107, 2144, 3829, 3830, 3833, 3834, 3874, 3908
+Tổng số người: 13,113 người
+Nhưng sau đó tôi đã xử lý vẫn thêm các line file đó vào với tên và các cột còn lại none cho đủ 4000 ảnh
+
+Trước
+2105,train_D10_20250806043230_000328.jpg,2688,1520,0.0,569.0993279999999,480.00004000000007,629.6680319999999,634.6494,no,unknown,unknown,no,no,"The person is wearing a brown shirt, which could be a jumpsuit or a long-sleeved shirt. The shirt is likely made of a soft, comfortable fabric, and it may have a collar or a hood, depending on the design. The color of the shirt is predominantly brown, which is a warm and earthy tone.",The person is wearing orange pants.,"The person is wearing orange shoes. However, the specific type of shoes cannot be determined from the image.",unknown,"The person is walking on a sidewalk, wearing a brown jumpsuit. They are carrying a bag, possibly a backpack, while moving along the path."
+2106,train_D10_20250806043230_000636.jpg,2688,1520,0.0,708.0998400000001,671.8194800000001,789.8688,892.61012,no,unknown,unknown,no,no,"The person is wearing a striped shirt, which is orange in color.","The person is wearing orange pants, which are likely cargo pants due to their design and color.","The person is wearing orange shoes, which are visible in the image.",unknown,"The person is standing on the street, holding a cell phone in their hand. They are likely engaged in a conversation or using the phone for some purpose, such as checking messages, browsing the internet, or using an app."
+2108,train_D10_20250806043230_001064.jpg,2688,1520,0.0,558.410496,625.6000799999999,637.8408959999999,705.26936,no,unknown,unknown,no,no,The person is wearing a black shirt.,The person is wearing black pants.,The person is wearing black shoes.,unknown,"The person is sitting on a chair, possibly in a salon or a similar setting. They are looking at their hair, possibly getting ready for a haircut or styling."
+2108,train_D10_20250806043230_001064.jpg,2688,1520,1.0,567.59136,493.36996,600.280128,656.78972,no,unknown,unknown,no,no,The person is wearing a blue shirt.,The person is wearing blue jeans.,The person is wearing black shoes.,unknown,"The person is standing with their arm extended, possibly posing for a picture or engaging in a conversation."
+2109,train_D10_20250806043230_001091.jpg,2688,1520,0.0,428.150016,661.75024,493.930752,851.68032,no,unknown,unknown,no,no,The person is wearing a black shirt.,The person is wearing black pants.,The person is wearing black shoes.,unknown,"The person is sitting on a chair, holding a book, and appears to be reading."
+
+Sau xử lý
+2105,train_D10_20250806043230_000328.jpg,2688,1520,0.0,569.0993279999999,480.00004000000007,629.6680319999999,634.6494,no,unknown,unknown,no,no,"The person is wearing a brown shirt, which could be a jumpsuit or a long-sleeved shirt. The shirt is likely made of a soft, comfortable fabric, and it may have a collar or a hood, depending on the design. The color of the shirt is predominantly brown, which is a warm and earthy tone.",The person is wearing orange pants.,"The person is wearing orange shoes. However, the specific type of shoes cannot be determined from the image.",unknown,"The person is walking on a sidewalk, wearing a brown jumpsuit. They are carrying a bag, possibly a backpack, while moving along the path."
+2106,train_D10_20250806043230_000636.jpg,2688,1520,0.0,708.0998400000001,671.8194800000001,789.8688,892.61012,no,unknown,unknown,no,no,"The person is wearing a striped shirt, which is orange in color.","The person is wearing orange pants, which are likely cargo pants due to their design and color.","The person is wearing orange shoes, which are visible in the image.",unknown,"The person is standing on the street, holding a cell phone in their hand. They are likely engaged in a conversation or using the phone for some purpose, such as checking messages, browsing the internet, or using an app."
+2107,train_D10_20250806043230_000641.jpg,,,,,,,,,,,,,,,,,
+2108,train_D10_20250806043230_001064.jpg,2688,1520,0.0,558.410496,625.6000799999999,637.8408959999999,705.26936,no,unknown,unknown,no,no,The person is wearing a black shirt.,The person is wearing black pants.,The person is wearing black shoes.,unknown,"The person is sitting on a chair, possibly in a salon or a similar setting. They are looking at their hair, possibly getting ready for a haircut or styling."
+2108,train_D10_20250806043230_001064.jpg,2688,1520,1.0,567.59136,493.36996,600.280128,656.78972,no,unknown,unknown,no,no,The person is wearing a blue shirt.,The person is wearing blue jeans.,The person is wearing black shoes.,unknown,"The person is standing with their arm extended, possibly posing for a picture or engaging in a conversation."
+2109,train_D10_20250806043230_001091.jpg,2688,1520,1.0,531.850368,535.37972,592.061568,698.1793200000001,no,unknown,unknown,no,no,The person is wearing a black shirt.,The person is wearing black pants.,The person is wearing black shoes.,unknown,"The person is standing in a room, holding a book in their hand. They are likely reading or preparing to read the book."
+
+
+Tương tự sau đây là Test
+Dehues5K/ImageCaptioning_each_part_Test
+Dehues5K/ImageCaptioning_each_part_Test/test_1-1727.csv
+Dehues5K/ImageCaptioning_each_part_Test/test_79-677.csv
+Dehues5K/ImageCaptioning_each_part_Test/test_678-955.csv
+Dehues5K/ImageCaptioning_each_part_Test/test_956-1727.csv
+
+🔢 Missing lines: [258, 260, 267, 273, 277, 356, 499, 668, 1617]
+
+Cũng đã bổ sung đầy đủ
+🚂 TRAIN DATASET MERGE
+Trước khi merge (từ count_labels.py):
+Tổng ảnh: 4,000
+Tổng labels: 14,227 (Class 0: 13,069 + Class 1: 1,158)
+Files có annotations: 3,871
+Files trống: 129
+Sau khi merge (từ analyze_persons_train.py):
+Ảnh được xử lý: 3,979 (99.48%)
+Ảnh thiếu: 21 (0.52%) - Lines: 369, 420, 439, 443, 446, 474, 662, 1155, 1194, 1213, 1216, 1219, 1220, 2107, 2144, 3829, 3830, 3833, 3834, 3874, 3908
+Labels được phân tích: 13,113 (chỉ Class 0 - người)
+Tỷ lệ: 13,113/13,069 = 100.34% (gần như đầy đủ)
+Sau khi bổ sung ảnh thiếu:
+Tổng ảnh: 4,000 (100%)
+Tổng rows: 13,134
+Labels có dữ liệu: 13,113
+Rows trống: 21
+🧪 TEST DATASET MERGE
+Trước khi merge (từ count_labels.py):
+Tổng ảnh: 1,727
+Tổng labels: 3,573 (Class 0: 3,149 + Class 1: 424)
+Files có annotations: 1,371
+Files trống: 356
+Sau khi merge (từ analyze_persons_test.py):
+Ảnh được xử lý: 1,718 (99.48%)
+Ảnh thiếu: 9 (0.52%) - Lines: 258, 260, 267, 273, 277, 356, 499, 668, 1617
+Labels được phân tích: 3,503 (chỉ Class 0 - người)
+Tỷ lệ: 3,503/3,149 = 111.24% (nhiều hơn do một số ảnh có nhiều người)
+Sau khi bổ sung ảnh thiếu:
+Tổng ảnh: 1,727 (100%)
+Tổng rows: 3,512
+Labels có dữ liệu: 3,503
+Rows trống: 9
+📈 TỔNG KẾT SO SÁNH
+Dataset	Ảnh gốc	Ảnh xử lý	Ảnh thiếu	Labels gốc (Class 0)	Labels phân tích	
+Train	4,000	3,979	21	13,069	13,113	
+Test	1,727	1,718	9	3,149	3,503	
+TOTAL	5,727	5,697	30	16,218	16,616	
+
+Sau đó tôi đã merg 2 csv ImageCaptioning của train và test lại
+Vẫn theo đúng thứ tự nhưng train trước test sau và thêm 1 cột sau cột line number là name_converted với tên cho mỗi ảnh tăng dần là DHS5K_0001 liên tiếp tăng cho tập test luôn
+Đay là demo
+1,DHS5K_0001,train_D01_20250806125835_000043.jpg,2688.0,1520.0,0.0,1340.1507839999997,292.37960000000004,1375.3205759999998,379.19896,no,unknown,unknown,no,no,The person is wearing a black shirt.,The person is wearing black pants.,The person is wearing black shoes.,unknown,"The person is standing in a dark room, wearing a black shirt and black pants. They are holding a black watch in their hand.",train
+1,DHS5K_0001,train_D01_20250806125835_000043.jpg,2688.0,1520.0,2.0,1985.04096,332.60944,2016.1008,400.00016,no,unknown,unknown,no,no,"The person is wearing a red shirt, which appears to be a long-sleeved shirt. The shirt has a striped pattern, giving it a unique and stylish appearance.",The person is wearing a pair of red pants.,The person is wearing black shoes.,unknown,"The person is standing in a room, wearing a red shirt and holding a pink ribbon. They appear to be posing for a picture or participating in an event that involves the ribbon.",train
+1,DHS5K_0001,train_D01_20250806125835_000043.jpg,2688.0,1520.0,3.0,1920.620352,328.79044000000005,1959.190464,400.00092,no,unknown,unknown,no,no,The person is wearing a red shirt.,The person is wearing orange pants.,"The person is wearing orange shoes. However, the specific details of the shoe type and color are not visible in the image.",unknown,"The person is walking, wearing an orange shirt and pants. They are likely engaged in some form of exercise or outdoor activity, as the bright color of their clothing makes them easily visible.",train
+1,DHS5K_0001,train_D01_20250806125835_000043.jpg,2688.0,1520.0,1.0,1816.350144,316.0802,1843.050048,388.12972,no,unknown,unknown,no,no,The person is wearing a yellow shirt.,The person is wearing blue jeans.,The person is wearing a pair of black shoes.,unknown,"The person is standing and wearing a yellow jacket. They are also holding a backpack, which suggests that they might be preparing for a trip or have just returned from one.",train
+1,DHS5K_0001,train_D01_20250806125835_000043.jpg,2688.0,1520.0,5.0,1867.209792,314.80036,1880.770752,355.92092,no,unknown,unknown,no,no,The person is wearing a black shirt.,The person is wearing black pants.,The person is wearing black shoes.,unknown,"The person is standing in front of a building, possibly a house, and appears to be looking at something. They are wearing a black shirt and are positioned near a pole.",train
+1,DHS5K_0001,train_D01_20250806125835_000043.jpg,2688.0,1520.0,4.0,451.40928,285.05928,466.05888,348.06936,no,unknown,unknown,no,no,The person is wearing a red shirt.,The person is wearing a pair of red pants.,The person is wearing black shoes.,unknown,"The person is standing in front of a flag, possibly posing for a picture or observing the flag.",train
+2,DHS5K_0002,train_D01_20250806125835_000096.jpg,2688.0,1520.0,6.0,2428.39968,353.51932000000005,2440.8693120000003,374.77956,no,unknown,unknown,no,no,The person is wearing a black shirt.,The person is wearing a pair of black pants.,The person is wearing black shoes.,unknown,"The person is standing in a room, wearing a brown coat. They are not engaged in any specific activity, but their presence in the room suggests that they might be waiting for someone or simply observing their surroundings.",train
+2,DHS5K_0002,train_D01_20250806125835_000096.jpg,2688.0,1520.0,3.0,470.8287360000001,301.39016,502.32940800000006,359.28088,no,unknown,unknown,no,no,The person is wearing a red shirt.,The person is wearing brown pants.,The person is wearing a pair of black shoes.,unknown,"The person is standing in front of a camera, possibly posing for a picture or participating in a video recording.",train
+2,DHS5K_0002,train_D01_20250806125835_000096.jpg,2688.0,1520.0,2.0,1853.830272,294.95068,1878.01152,353.56036,no,unknown,unknown,no,no,The person is wearing a sleeveless shirt.,The person is wearing a pair of black pants.,The person is wearing black shoes.,unknown,"The person is standing in front of a computer, possibly working or browsing the internet. They are wearing a sleeveless shirt, which suggests that they might be in a casual or relaxed environment.",train
+2,DHS5K_0002,train_D01_20250806125835_000096.jpg,2688.0,1520.0,1.0,1832.580288,318.76072000000005,1858.22112,356.49016,no,unknown,unknown,no,no,The person is wearing a yellow shirt.,The person is wearing a pair of black pants.,The person is wearing a pair of black shoes.,unknown,"The person is playing a guitar, holding it up in the air, and appears to be enjoying the activity.",train
+2,DHS5K_0002,train_D01_20250806125835_000096.jpg,2688.0,1520.0,0.0,1664.0588159999998,290.55028,1680.1787519999998,323.5206,no,unknown,unknown,no,no,The person is wearing a black shirt.,The person is wearing black pants.,The person is wearing black shoes.,unknown,"The person is standing in a field, possibly in a forest, and looking at the camera. They are wearing a black shirt and appear to be posing for a picture.",train
+2,DHS5K_0002,train_D01_20250806125835_000096.jpg,2688.0,1520.0,7.0,1298.091648,277.72984,1329.6003839999998,354.66008000000005,no,unknown,unknown,no,no,The person is wearing a black shirt.,The person is wearing black pants.,The person is wearing black shoes.,unknown,"The person is standing in a room, holding a bag in their hand. They are wearing a black jacket and appear to be looking at the camera.",train
+2,DHS5K_0002,train_D01_20250806125835_000096.jpg,2688.0,1520.0,4.0,534.19968,298.10088,571.9392,325.57032,no,unknown,unknown,no,no,The person is wearing a white shirt.,The person is wearing a pair of black pants.,The person is wearing black shoes.,unknown,"The person is sitting in a chair, holding a book, and appears to be reading.",train
+2,DHS5K_0002,train_D01_20250806125835_000096.jpg,2688.0,1520.0,5.0,632.749824,281.60964,658.758912,340.5902,no,unknown,unknown,no,no,The person is wearing a brown shirt.,The person is wearing brown pants.,The person is wearing brown shoes.,unknown,"The person is standing in a room, holding a cell phone. They are likely engaged in a conversation or using the phone for some purpose, such as browsing the internet, checking messages, or using an app.",train
+3,DHS5K_0003,train_D01_20250806125835_000218.jpg,2688.0,1520.0,0.0,1806.099456,307.52032,1839.758592,363.89104,no,unknown,unknown,no,no,The person is wearing a gray shirt.,The person is wearing black pants.,The person is wearing black shoes.,unknown,"The person is sitting on a chair, wearing a jacket, and appears to be engaged in a conversation with someone else. They are also holding a cell phone, which might be used for communication or capturing the moment.",train
+3,DHS5K_0003,train_D01_20250806125835_000218.jpg,2688.0,1520.0,4.0,1800.07968,361.14896,1846.869696,417.51968,yes,The person is wearing a hard hat or helmet.,Orange,no,no,The person is wearing a yellow shirt.,The person is wearing white pants.,The person is wearing black shoes.,unknown,"The person is bending over and working on a bicycle. They are likely fixing or adjusting the bike's components, such as the chain, gears, or brakes.",train
+3998,DHS5K_3998,train_D13_20250813103851_001190.jpg,2688.0,1520.0,0.0,1649.1995520000005,24.419559999999933,1945.269312,901.29996,no,unknown,unknown,no,no,The person is wearing a long-sleeved orange shirt.,The person is wearing orange pants.,"The person is wearing orange shoes. However, the specific type of shoes cannot be determined from the image.",unknown,"The person is walking down a street, wearing an orange jumpsuit. They are likely engaged in some form of work or activity that requires the use of such attire.",train
+3998,DHS5K_3998,train_D13_20250813103851_001190.jpg,2688.0,1520.0,1.0,1934.360064,48.03960000000001,2036.50944,235.82952,no,unknown,unknown,no,no,The person is wearing a red shirt.,The person is wearing orange pants.,The person is wearing black shoes.,unknown,"The person is standing in a room, wearing a red shirt and pants. They are holding a remote control in their hand, possibly preparing to operate a device or entertainment system.",train
+3999,DHS5K_3999,train_D13_20250813103851_001308.jpg,2688.0,1520.0,3.0,1978.248384,40.65011999999999,2031.989568,227.24988,no,unknown,unknown,no,no,The person is wearing a blue shirt.,The person is wearing brown pants.,The person is wearing a pair of black shoes.,unknown,"The person is sitting in a chair, possibly in a room with a dining table. They are looking at something, possibly a book or a piece of paper, and seem to be engaged in reading or studying.",train
+3999,DHS5K_3999,train_D13_20250813103851_001308.jpg,2688.0,1520.0,0.0,1756.101312,28.360160000000008,1912.400448,803.14976,no,unknown,unknown,no,no,"The person is wearing an orange shirt, which is likely a jumpsuit or a similar type of clothing. The color of the shirt is distinct and easily noticeable.",The person is wearing orange pants.,"The person is wearing orange shoes, which are visible in the image.",unknown,"The person is standing with their hands on their hips, wearing an orange jumpsuit. They appear to be posing for a picture or simply taking a break.",train
+3999,DHS5K_3999,train_D13_20250813103851_001308.jpg,2688.0,1520.0,1.0,1912.569792,87.91984000000002,2025.500736,240.19952,yes,"The person is wearing a hard hat or helmet, which is designed to protect the head from potential injuries in construction or industrial settings.",Yellow,no,no,"The person is wearing a long-sleeved shirt, which is orange in color.",The person is wearing orange pants.,The person is wearing orange shoes.,unknown,"The person is holding a blue bag, possibly a lunch bag, and appears to be preparing to eat or carry the bag. They are wearing an orange shirt and a hard hat, which suggests that they might be working in a construction or industrial setting.",train
+3999,DHS5K_3999,train_D13_20250813103851_001308.jpg,2688.0,1520.0,2.0,2387.500416,260.49988,2663.1601920000003,709.05948,no,unknown,unknown,no,no,The person is wearing a long-sleeved orange shirt.,"The person is wearing orange coveralls, which are a type of pants designed for protection and durability. The coveralls are likely made of a durable material, such as polyester or nylon, and are designed to provide a barrier against dirt, dust, and other environmental elements. The color of the coveralls is orange, which is a bright and easily visible color, making it easier for others to spot the wearer in various environments.","The person is wearing orange shoes. However, the specific type and color of the shoes cannot be determined from the image.",unknown,"The person is standing in a room, wearing an orange jumpsuit. They are leaning against a wall, possibly taking a break or resting.",train
+4000,DHS5K_4000,train_D13_20250813103851_001361.jpg,2688.0,1520.0,0.0,1954.069824,44.93044,2036.169408,241.48012000000003,no,unknown,unknown,no,no,The person is wearing a red shirt.,The person is wearing orange pants.,The person is wearing a pair of black shoes.,unknown,"The person is holding a pair of scissors, possibly preparing to cut something or engage in a crafting activity.",train
+4000,DHS5K_4000,train_D13_20250813103851_001361.jpg,2688.0,1520.0,1.0,1808.279424,22.24976000000004,1944.480384,709.42048,no,unknown,unknown,no,no,The person is wearing a bright orange shirt.,The person is wearing orange pants.,"The person is wearing orange shoes. However, the specific type and color of the shoes are not visible in the image.",unknown,"The person is standing in a room, wearing an orange outfit. They are holding a clock in their hand, possibly checking the time or preparing to set it.",train
+4000,DHS5K_4000,train_D13_20250813103851_001361.jpg,2688.0,1520.0,2.0,1706.099136,35.660720000000026,2064.159552,804.3004000000001,no,unknown,unknown,no,no,"The person is wearing an orange shirt, which is likely a work shirt or a uniform shirt. The color is visible, and it is a bright orange.",The person is wearing orange pants.,"The person is wearing orange shoes, which are visible in the image.",unknown,"The person is standing in a room, wearing an orange jumpsuit. They are looking at their watch, possibly checking the time or monitoring their work schedule.",train
+1,DHS5K_4001,testD01_20250813181105_000.jpg,2688.0,1520.0,0.0,2002.670208,314.16956,2023.900032,373.49972,no,unknown,unknown,no,no,The person is wearing a white shirt.,The person is wearing black pants.,The person is wearing a pair of black shoes.,unknown,"The person is sitting in a chair, possibly in a dark room, and looking at the camera. They are not engaged in any specific activity, but their focus on the camera suggests that they might be posing for a photo or participating in a video call.",test
+1,DHS5K_4001,testD01_20250813181105_000.jpg,2688.0,1520.0,1.0,2105.800704,344.59008,2128.1003520000004,407.60016,no,unknown,unknown,no,no,The person is wearing a red shirt.,The person is wearing red pants.,The person is wearing a pair of red shoes.,unknown,"The person is standing in front of a camera, possibly posing for a picture or participating in a video recording.",test
+2,DHS5K_4002,testD01_20250813181105_001.jpg,2688.0,1520.0,0.0,2105.640768,350.80004,2122.400448,393.89964,no,unknown,unknown,no,no,The person is wearing a black shirt.,The person is wearing black pants.,The person is wearing black shoes.,unknown,"The person is sitting in a chair, possibly in a room with a white background. They are not engaged in any specific activity, but rather just sitting and possibly observing their surroundings or waiting for something.",test
+2,DHS5K_4002,testD01_20250813181105_001.jpg,2688.0,1520.0,1.0,2002.90944,313.59955999999994,2023.999488,372.78988,no,unknown,unknown,no,no,The person is wearing a white shirt.,The person is wearing blue jeans.,The person is wearing black shoes.,unknown,"The person is standing in a room, wearing a white shirt and tie. They are also wearing a pair of jeans.",test
+2,DHS5K_4002,testD01_20250813181105_001.jpg,2688.0,1520.0,2.0,2073.6992640000003,341.98936000000003,2097.700416,408.79944,no,unknown,unknown,no,no,The person is wearing a red shirt.,The person is wearing white pants.,The person is wearing a pair of black shoes.,unknown,"The person is standing in a room, wearing a red dress. They are also holding a red blanket, which they are either holding or draping over their shoulder.",test
+3,DHS5K_4003,testD01_20250813181105_002.jpg,2688.0,1520.0,0.0,2006.090688,316.16912,2025.801792,372.29968,no,unknown,unknown,no,no,The person is wearing a white shirt.,The person is wearing black pants.,The person is wearing black shoes.,unknown,"The person is standing in front of a camera, possibly posing for a picture or participating in a video recording.",test
+3,DHS5K_4003,testD01_20250813181105_002.jpg,2688.0,1520.0,2.0,2106.089664,351.2492,2122.300992,393.69976,no,unknown,unknown,no,no,The person is wearing a white shirt.,The person is wearing white pants.,The person is wearing black shoes.,unknown,"The person is sitting down, possibly in a chair, and looking at something. They are not engaged in any specific activity, but their focus is directed towards the object or scene they are observing.",test
+3,DHS5K_4003,testD01_20250813181105_002.jpg,2688.0,1520.0,1.0,2069.950848,338.6408,2097.400704,401.90016,no,unknown,unknown,no,no,The person is wearing a red shirt.,The person is wearing a pair of red pants.,The person is wearing a pair of red shoes.,unknown,"The person is standing in front of a camera, possibly posing for a photo or participating in a video recording.",test
+
+

@@ -1,0 +1,125 @@
+PHÂN TÍCH THEO PATTERN BY TECHNICAL - DEHUES3K
+
+Pattern	Khoảng R-FBG (Min–Max)	Số lượng ảnh	Tỷ lệ (%)	R-HW (Min–Max)	Pixel Density (Min–Max)	Hue (Min–Max)	Saturation (Min–Max)	Brightness (Min–Max)	Mean (Min–Max)	Std (Min–Max)	Đặc điểm kỹ thuật
+R-FBG_1	0.168 → 0.189	74	2.52	2688x1520	1.000000 → 1.000000	54.367 → 63.141	27.772 → 40.685	112.406 → 129.491	105.791 → 123.239	51.576 → 62.069	Ảnh có nhiều nền (background), đối tượng nhỏ, sáng yếu; pixel density thấp → vùng ít chi tiết.
+R-FBG_2	0.191 → 0.211	244	8.29	2688x1520	1.000000 → 1.000000	54.014 → 81.491	29.268 → 44.086	109.820 → 129.638	104.215 → 121.658	50.794 → 65.343	Ảnh trung bình, có cả foreground và background rõ; độ bão hòa màu tăng nhẹ; sáng hơn.
+R-FBG_3	0.211 → 0.233	1162	39.50	2688x1520	1.000000 → 1.000000	53.982 → 87.956	27.675 → 45.281	109.866 → 129.623	104.334 → 121.676	49.474 → 65.750	Cân bằng sáng tốt, độ tương phản cao, bão hòa màu ổn định.
+R-FBG_4	0.233 → 0.254	898	30.52	2688x1520	1.000000 → 1.000000	59.837 → 87.708	25.894 → 45.320	110.604 → 129.706	104.962 → 121.091	50.307 → 67.807	Foreground chiếm đa số, ảnh sáng mạnh; đối tượng lớn, có thể là cận cảnh người hoặc vật.
+R-FBG_5	0.254 → 0.276	564	19.17	2688x1520	1.000000 → 1.000000	62.549 → 83.674	26.172 → 43.994	114.885 → 131.888	106.352 → 123.035	51.092 → 67.766	Gần như full foreground, rất ít background; ảnh rõ, sáng cao, thường là close-up hoặc khung hẹp.
+
+
+Chỉ số	Giá trị / Khoảng	Đánh giá kỹ thuật			R-FBG_1
+Số lượng ảnh	74	2.52
+Tỷ lệ foreground	0.168 → 0.189	Tỷ lệ foreground trung bình, cân bằng với background
+R-HW (Height/Width)	2688x1520	Ảnh khung chuẩn HD, tỉ lệ 16:9, ổn định.
+Pixel Density	1.000000 → 1.000000	Mật độ điểm ảnh chuẩn, chất lượng ảnh ổn định
+Hue (Màu chủ đạo)	54.367 → 63.141	Gam màu hẹp, có thể có bias về màu sắc cụ thể
+Saturation (Độ bão hòa)	27.772 → 40.685	Độ bão hòa màu thấp, ảnh có thể nhạt màu
+Brightness (Độ sáng)	112.406 → 129.491	Độ sáng cao, ảnh sáng rõ
+Mean (Giá trị trung bình)	105.791 → 123.239	Giá trị trung bình rất cao, ảnh rất sáng
+Std (Độ tương phản)	51.576 → 62.069	Độ tương phản cao, ảnh sắc nét
+ 
+
+Chỉ số	Giá trị / Khoảng	Đánh giá kỹ thuật			R-FBG_2
+Số lượng ảnh	244	8.29
+Tỷ lệ foreground	0.191 → 0.211	Tỷ lệ foreground cao, ảnh tập trung vào đối tượng chính
+R-HW (Height/Width)	2688x1520	Ảnh khung chuẩn HD, tỉ lệ 16:9, ổn định.
+Pixel Density	1.000000 → 1.000000	Mật độ điểm ảnh chuẩn, chất lượng ảnh ổn định
+Hue (Màu chủ đạo)	54.014 → 81.491	Gam màu hẹp, có thể có bias về màu sắc cụ thể
+Saturation (Độ bão hòa)	29.268 → 44.086	Độ bão hòa màu thấp, ảnh có thể nhạt màu
+Brightness (Độ sáng)	109.820 → 129.638	Độ sáng cao, ảnh sáng rõ
+Mean (Giá trị trung bình)	104.215 → 121.658	Giá trị trung bình rất cao, ảnh rất sáng
+Std (Độ tương phản)	50.794 → 65.343	Độ tương phản cao, ảnh sắc nét
+
+
+Chỉ số	Giá trị / Khoảng	Đánh giá kỹ thuật			R-FBG_3
+Số lượng ảnh	1162	39.50
+Tỷ lệ foreground	0.211 → 0.233	Tỷ lệ foreground cao, ảnh tập trung vào đối tượng chính
+R-HW (Height/Width)	2688x1520	Ảnh khung chuẩn HD, tỉ lệ 16:9, ổn định.
+Pixel Density	1.000000 → 1.000000	Mật độ điểm ảnh chuẩn, chất lượng ảnh ổn định
+Hue (Màu chủ đạo)	53.982 → 87.956	Gam màu trung bình, màu sắc tự nhiên
+Saturation (Độ bão hòa)	27.675 → 45.281	Độ bão hòa màu thấp, ảnh có thể nhạt màu
+Brightness (Độ sáng)	109.866 → 129.623	Độ sáng cao, ảnh sáng rõ
+Mean (Giá trị trung bình)	104.334 → 121.676	Giá trị trung bình rất cao, ảnh rất sáng
+Std (Độ tương phản)	49.474 → 65.750	Độ tương phản cao, ảnh sắc nét
+
+
+Chỉ số	Giá trị / Khoảng	Đánh giá kỹ thuật			R-FBG_4
+Số lượng ảnh	898	30.52
+Tỷ lệ foreground	0.233 → 0.254	Tỷ lệ foreground cao, ảnh tập trung vào đối tượng chính
+R-HW (Height/Width)	2688x1520	Ảnh khung chuẩn HD, tỉ lệ 16:9, ổn định.
+Pixel Density	1.000000 → 1.000000	Mật độ điểm ảnh chuẩn, chất lượng ảnh ổn định
+Hue (Màu chủ đạo)	59.837 → 87.708	Gam màu hẹp, có thể có bias về màu sắc cụ thể
+Saturation (Độ bão hòa)	25.894 → 45.320	Độ bão hòa màu thấp, ảnh có thể nhạt màu
+Brightness (Độ sáng)	110.604 → 129.706	Độ sáng cao, ảnh sáng rõ
+Mean (Giá trị trung bình)	104.962 → 121.091	Giá trị trung bình rất cao, ảnh rất sáng
+Std (Độ tương phản)	50.307 → 67.807	Độ tương phản cao, ảnh sắc nét
+
+
+Chỉ số	Giá trị / Khoảng	Đánh giá kỹ thuật			R-FBG_5
+Số lượng ảnh	564	19.17
+Tỷ lệ foreground	0.254 → 0.276	Tỷ lệ foreground rất cao, ảnh cận cảnh hoặc đối tượng lớn
+R-HW (Height/Width)	2688x1520	Ảnh khung chuẩn HD, tỉ lệ 16:9, ổn định.
+Pixel Density	1.000000 → 1.000000	Mật độ điểm ảnh chuẩn, chất lượng ảnh ổn định
+Hue (Màu chủ đạo)	62.549 → 83.674	Gam màu hẹp, có thể có bias về màu sắc cụ thể
+Saturation (Độ bão hòa)	26.172 → 43.994	Độ bão hòa màu thấp, ảnh có thể nhạt màu
+Brightness (Độ sáng)	114.885 → 131.888	Độ sáng cao, ảnh sáng rõ
+Mean (Giá trị trung bình)	106.352 → 123.035	Giá trị trung bình rất cao, ảnh rất sáng
+Std (Độ tương phản)	51.092 → 67.766	Độ tương phản cao, ảnh sắc nét
+
+
+Nhóm	Khoảng R-FBG	Nhận định	Ứng dụng thực tế	Đề xuất	Đánh giá chung
+R-FBG_1	0.168 – 0.190	Ảnh có nhiều nền (background), đối tượng nhỏ hoặc xa, sáng yếu, mật độ chi tiết thấp.	Dùng cho mô hình học cảnh rộng hoặc xa (context scenes).	Tăng sáng (brightness augmentation) hoặc crop foreground để cân bằng dataset.
+R-FBG_2	0.190 – 0.211	Ảnh trung bình, foreground bắt đầu rõ hơn, màu sắc tự nhiên, ánh sáng ổn định.	Phù hợp cho training cơ bản, đặc trưng rõ, không nhiễu sáng.	Giữ nguyên tỷ lệ nhóm này làm baseline huấn luyện.
+R-FBG_3	0.211 – 0.233	Ảnh cân bằng sáng tốt, độ tương phản rõ, màu sắc trung tính và ổn định.	Dùng làm baseline training subset, dữ liệu ổn định, ánh sáng tốt.	Fine-tune mô hình chính trên nhóm này; duy trì phân bố sáng/màu gốc.
+R-FBG_4	0.233 – 0.254	Ảnh thuộc nhóm foreground chiếm ưu thế, ánh sáng mạnh, màu sắc rực rỡ.	Dành cho close-up training hoặc crowded-object detection.	Đây là vùng ảnh có độ rõ cao, thích hợp cho các tác vụ phát hiện, phân loại và nhận diện chi tiết.
+R-FBG_5	0.254 – 0.276	Thể hiện cảnh cận chủ thể (close shot) hoặc nhiều người ở khoảng cách gần.	Dùng làm nhóm kiểm thử độ bền mô hình (robustness test).	Không nên huấn luyện nhiều; chỉ dùng cho validation/test.
+
+
+PHÂN TÍCH THEO PATTERN BY SCENE - DEHUES3K
+
+Loại áo (Type)	Số lượng (Count)	Tỷ lệ (%)	Màu phổ biến	Ghi chú kỹ thuật		Shirt
+T-shirt / Shirt	~11291	100	Black (41%), White (23%), Bright(11%)	Dạng phổ biến nhất, bias mạnh về màu tối.
+
+
+Loại quần (Type)	Số lượng (Count)	Tỷ lệ (%)	Màu phổ biến	Ghi chú kỹ thuật		Pants
+Pants / Jeans >50%	~11291	100	Black (61%), Blue (30%), Gray (4%)	Loại quần dài phổ biến, bias màu tối.
+
+
+Loại mũ (Type)	Số lượng (Count)	Tỷ lệ (%) (trong nhóm Yes)	Màu phổ biến	Ghi chú kỹ thuật		Hat
+Hard Hat / Helmet	755	96	White (42%), Black (26%)...	Liên quan PPE, xuất hiện ở cảnh công trường.
+Other (<5%)	0	4	Yellow, Blue, Brown	Gom nhóm baseball, cowboy, other casual hats.
+
+
+Trạng thái	Số lượng (Count)	Tỷ lệ (%)	Màu phổ biến	Môi trường phổ biến	Ghi chú kỹ thuật	Mask
+Yes	329	3	White, Black	Indoor (Coffee, Office)	Hiếm, chủ yếu trong nhà, dễ bị bias context.
+No	10915	97	—	Outdoor	Mặc định không có khẩu trang.
+
+
+Trạng thái	Số lượng (Count)	Tỷ lệ (%)	Màu phổ biến	Ghi chú kỹ thuật		Gloves
+Yes	263	2	Grey,Black
+No	10981	98	—
+
+
+Hoạt động (Action)	Số lượng (Count)	Tỷ lệ (%)	Môi trường phổ biến	Ghi chú kỹ thuật		Activity
+Standing	5954	53	All Cameras	Dáng chủ đạo, dễ detect.
+Sitting	2592	23	Indoor	Hành vi tĩnh, phù hợp human pose.
+Walking	697	6	Outdoor	Hành vi di chuyển, phù hợp tracking.
+Unknown	2048	18	Mixed	Gom nhóm: holding, riding, bending, playing...
+
+
+Tư thế (Pose)	Số lượng (Count)	Tỷ lệ (%)	Môi trường phổ biến	Ghi chú kỹ thuật		Pose
+Standing	6661	59	All Cameras	Dáng chủ đạo, dễ detect.
+Sitting	2588	23	Indoor	Hành vi tĩnh, phù hợp human pose.
+Lying	327	2.9	Outdoor	Hành vi khó nhận diện
+Unknown	1715	15	Mixed	Gom nhóm: holding, riding, bending, playing...
+
+
+Nhóm	Số loại chính	Tổng mẫu	Tỷ lệ nhóm phụ (<5%)	Bias chính		Overall
+Shirt	15	11,291	5.80%	Màu tối, T-shirt.
+Pants	18	11,291	6.10%	Màu đen/xanh, quần dài.
+Hat	7	755	31.60%	PPE (helmet, hard hat).
+Mask	1	329	1.80%	Indoor bias.
+Gloves	1	263	3.10%	PPE.
+Activity	3	11,291	19.50%	Standing/Walking bias.
+Pose	3	11,291	19.50%	Standing/Walking bias.
